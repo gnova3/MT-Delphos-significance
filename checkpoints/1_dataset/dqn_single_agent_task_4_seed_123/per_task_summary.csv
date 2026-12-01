@@ -1,2 +1,0 @@
-task_id,task_name,n_episodes,reward_mean,reward_std,reward_min,reward_max,reward_median,positive_reward_ratio,neg1_ratio,mean_episode_length,std_episode_length,mean_horizon_ratio,forced_stop_ratio,mean_valid_actions,mean_unique_specifications,mean_unique_actions,mean_runtime_seconds,n_unique_specs,spec_entropy,repeated_spec_ratio
-5,NorwayVTT,10000,0.13015376191872569,0.06141087988699902,-1.0,0.18183134394094694,0.1508068234461404,0.9984,0.0016,5.8727,0.6747552963852895,0.9787833333333332,0.9515,61.62384,6.8242,5.8312,0.46285714416503904,2624,7.371442015938924,0.7376

@@ -1,2 +1,0 @@
-task_id,task_name,n_episodes,reward_mean,reward_std,reward_min,reward_max,reward_median,positive_reward_ratio,neg1_ratio,mean_episode_length,std_episode_length,mean_horizon_ratio,forced_stop_ratio,mean_valid_actions,mean_unique_specifications,mean_unique_actions,mean_runtime_seconds,n_unique_specs,spec_entropy,repeated_spec_ratio
-6,Arentze2013,10000,-0.2728747880157567,0.5691405443513257,-1.0,0.1798934901423839,0.16909889936272515,0.6201,0.3799,9.8108,4.101292888833959,0.8175666666666668,0.7407,56.03869912698412,10.5515,9.4417,1.211198977613449,7790,8.106293354263332,0.221

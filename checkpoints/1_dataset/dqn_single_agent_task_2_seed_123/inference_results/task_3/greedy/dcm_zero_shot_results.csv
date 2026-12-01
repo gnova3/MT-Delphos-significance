@@ -1,2 +1,0 @@
-task_id,task_name,specification_key,reward,episode_length,search_strategy,attempt_found,is_converged,checkpoint_name,agent_type,training_tasks_count,LLout,AIC,BIC,numParams,maximum,timeTaken,successfulEstimation
-3,Swissmetro,1110_2316_3110_4324_5000_6110_7000,0.0798943442483729,10,greedy,0,True,dqn_single_agent_task_2_seed_123,dqn_single_agent,2,-5115.2102553738005,10254.420510747575,10336.260041563008,12.0,-5115.210255373788,0.785236120223999,1

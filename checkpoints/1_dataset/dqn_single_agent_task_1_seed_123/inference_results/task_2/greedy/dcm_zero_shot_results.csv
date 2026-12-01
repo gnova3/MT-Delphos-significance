@@ -1,2 +1,0 @@
-task_id,task_name,specification_key,reward,episode_length,search_strategy,attempt_found,is_converged,checkpoint_name,agent_type,training_tasks_count,LLout,AIC,BIC,numParams,maximum,timeTaken,successfulEstimation
-2,Decisions,1110_2122_3221_4110_5000_6000_7000,0.6721020251759685,8,greedy,0,True,dqn_single_agent_task_1_seed_123,dqn_single_agent,1,-3612.353187066177,7324.706374132354,7681.895030517557,50.0,-3612.353187066177,12.348930835723877,1

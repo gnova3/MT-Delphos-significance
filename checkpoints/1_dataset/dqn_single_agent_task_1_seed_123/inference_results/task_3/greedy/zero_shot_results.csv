@@ -1,2 +1,0 @@
-task_id,task_name,specification_key,reward,episode_length,search_strategy,attempt_found
-3,Swissmetro,1110_2110_3122_4226_5000_6226_7000,0.10830000875357904,10,greedy,0
