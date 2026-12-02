@@ -59,3 +59,36 @@ Run commands from the repository root:
   ```bash
   python code/experiments/7_estimate_final_specifications.py
   ```
+- Dataset 23 inference (Case A: zero-shot, Case B1: few-shot base, Case B2: few-shot extended):
+  ```bash
+  # Case A: Zero-shot
+  python code/experiments/8_inference_dataset_23.py \
+    --mode zero_shot \
+    --max-attempts 20000 \
+    --n-models 1000 \
+    --temperature 0.05 \
+    --n-workers 8
+
+  # Case B1: Few-shot (base catalogue)
+  python code/experiments/8_inference_dataset_23.py \
+    --mode few_shot_base \
+    --adaptation-rounds 1000 \
+    --max-adaptation-attempts 3000 \
+    --batch-size 16 \
+    --n-models 1000 \
+    --max-attempts 20000 \
+    --temperature 0.05 \
+    --n-workers 8
+
+  # Case B2: Few-shot (extended catalogue)
+  python code/experiments/8_inference_dataset_23.py \
+    --mode few_shot_extended \
+    --adaptation-rounds 1000 \
+    --max-adaptation-attempts 3000 \
+    --batch-size 16 \
+    --n-models 1000 \
+    --max-attempts 20000 \
+    --temperature 0.05 \
+    --n-workers 8
+  ```
+  Adapted weights for few-shot runs are saved with `save_mode="full"` to `inference/dataset_23/few_shot_base/adapted_checkpoint.pt` and `inference/dataset_23/few_shot_extended/adapted_checkpoint.pt`.
