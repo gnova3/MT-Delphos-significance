@@ -1,6 +1,7 @@
 id: RESP_ID
 choice: CHOICE
 panel: true
+asc: false
 alternatives:
   left:
     id: 1

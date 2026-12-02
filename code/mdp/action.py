@@ -127,11 +127,15 @@ class ActionSpace:
         # add ADD actions
         if not self.linear_additive:
             for attribute_id in self.attribute_ids:
+                if attribute_id == self.ASC_ATTRIBUTE_ID and not getattr(self.task, "has_asc", True):
+                    continue
                 actions.append(Action(type=ActionType.ADD, attribute_id=attribute_id))
 
         # add CHANGE actions
         for attribute_id in self.attribute_ids:
             if attribute_id == self.ASC_ATTRIBUTE_ID:
+                if not getattr(self.task, "has_asc", True):
+                    continue
                 for covariate_id in self.covariate_ids:
                     actions.append(
                         Action(

@@ -159,7 +159,8 @@ class Task:
     rewards_path: Path
     choice_column: str
     id_column: str
-    is_panel: bool   
+    is_panel: bool
+    has_asc: bool
     
     ll_null: float
     ll_linear: float
