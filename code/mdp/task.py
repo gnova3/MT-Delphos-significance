@@ -208,8 +208,9 @@ class Task:
 
         attributes = []
 
-        asc = Attribute(id=1, name="ASC", alternative={})
-        attributes.append(asc)
+        if config.get("asc", True):
+            asc = Attribute(id=1, name="ASC", alternative={})
+            attributes.append(asc)
         
         for name, spec in config["attributes"].items():
             mapping = {}
