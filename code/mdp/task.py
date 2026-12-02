@@ -248,6 +248,7 @@ class Task:
             choice_column=config["choice"],
             id_column=config["id"],
             is_panel=config["panel"],
+            has_asc=bool(config.get("asc", True)),
             ll_null=config.get("ll_null"),
             ll_linear=config.get("ll_linear"),
             n_obs=config.get("n_obs"),
