@@ -55,6 +55,16 @@ covariates:
       - 1
       - 2
       - 3
+  car_access:
+    id: 4
+    source: NCARS_PRIVATE
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4    
   education:
     id: 7
     source: EDU_COMB
@@ -164,9 +174,9 @@ covariates:
       - 6
       - 7
       - 8
-path_choice_dataset: choice_data.csv
+path_choice_dataset: SP_data_VTT2022_car_exp1A_formatted.csv
 rewards_path: rewards
-ll_null: null
-ll_linear: null
-n_obs: null
-df_name: KiM2024_SP1_Car_v10
+ll_null: -10358.391466287821
+ll_linear: -7866.18
+n_obs: 14944
+df_name:  SP_data_VTT2022_car_exp1A
