@@ -164,10 +164,11 @@ def run_pareto_and_oos(
     output_dir: Path,
     checkpoint_path: Path,
     n_models: int,
-    max_attempts: int,
+    max_attempts: int | None,
     temperature: float,
     n_workers: int,
     extra_metadata: dict,
+    time_limit: float | None,
 ) -> None:
     """Run Boltzmann search on train_task, evaluate Pareto front on test_task, and save."""
     results_df, attempts_df = run_zero_shot_inference(
@@ -175,6 +176,7 @@ def run_pareto_and_oos(
         task=train_task,
         n_models=n_models,
         max_attempts=max_attempts,
+        max_time_seconds=time_limit,
         strategy="boltzmann",
         temperature=temperature,
         n_workers=n_workers,
@@ -182,7 +184,13 @@ def run_pareto_and_oos(
         return_attempt_log=True,
     )
 
-    pareto_df = results_df[results_df.get("is_pareto", False)]
+    if results_df.empty:
+        print("WARNING: No successfully estimated models.")
+        pareto_df = results_df.copy()
+    else:
+        pareto_df = results_df.loc[
+            results_df["is_pareto"].fillna(False).astype(bool)
+        ].copy()
     held_out_df = None
     if not pareto_df.empty:
         print(f"Evaluating {len(pareto_df)} Pareto model(s) on held-out 20% test split...")
@@ -290,6 +298,7 @@ def run_case_a_zero_shot(args: argparse.Namespace) -> None:
         task=task,
         n_models=args.n_models,
         max_attempts=args.max_attempts,
+        max_time_seconds=args.time_limit,
         strategy="boltzmann",
         temperature=args.temperature,
         n_workers=args.n_workers,
@@ -298,7 +307,13 @@ def run_case_a_zero_shot(args: argparse.Namespace) -> None:
         split_seed=args.seed,
         return_attempt_log=True,
     )
-    pareto_df = results_df[results_df.get("is_pareto", False)]
+    if results_df.empty:
+        print("WARNING: No successfully estimated models.")
+        pareto_df = results_df.copy()
+    else:
+        pareto_df = results_df.loc[
+            results_df["is_pareto"].fillna(False).astype(bool)
+        ].copy()
     held_out_df = None
     if not pareto_df.empty:
         print(f"Evaluating {len(pareto_df)} Pareto model(s) on held-out 20% test split...")
@@ -358,6 +373,7 @@ def run_case_b1_few_shot_base(args: argparse.Namespace) -> None:
         checkpoint_path=args.checkpoint,
         n_models=args.n_models,
         max_attempts=args.max_attempts,
+        time_limit=args.time_limit,
         temperature=args.temperature,
         n_workers=args.n_workers,
         extra_metadata=adapt_meta,
@@ -434,6 +450,7 @@ def run_case_b2_few_shot_extended(args: argparse.Namespace) -> None:
         max_attempts=args.max_attempts,
         temperature=args.temperature,
         n_workers=args.n_workers,
+        time_limit=args.time_limit,
         extra_metadata=adapt_meta,
     )
 
@@ -454,8 +471,26 @@ def parse_args() -> argparse.Namespace:
         default=DEFAULT_CHECKPOINT,
         help="Path to pre-trained Delphos checkpoint.",
     )
-    parser.add_argument("--n-models", type=int, default=100, help="Target converged unique models for Pareto search.")
-    parser.add_argument("--max-attempts", type=int, default=500, help="Max proposal attempts during Pareto search.")
+    parser.add_argument(
+        "--n-models",
+        type=int,
+        default=400,
+        help="Target converged unique models for Pareto search."
+    )
+
+    parser.add_argument(
+        "--max-attempts",
+        type=float,
+        default=float("inf"),
+        help="Maximum proposal attempts during Pareto search."
+    )
+
+    parser.add_argument(
+    "--time-limit",
+    type=float,
+    default=None,
+    help="Maximum inference time in seconds. Default: unlimited."
+)
     parser.add_argument("--adaptation-rounds", type=int, default=50, help="Valid adaptation episodes for few-shot.")
     parser.add_argument("--max-adaptation-attempts", type=int, default=300, help="Max adaptation attempts.")
     parser.add_argument("--temperature", type=float, default=0.05, help="Boltzmann temperature (default: 0.05).")
