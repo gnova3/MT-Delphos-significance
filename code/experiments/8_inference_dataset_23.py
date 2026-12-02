@@ -39,13 +39,14 @@ if str(ROOT) not in sys.path:
 from agent.delphos import Delphos
 from agent.encoder import ZStateConfig
 from agent.replay_buffer import make_replay_buffer
-from env.apollo.estimator import run_apollo_estimation
+from env.apollo.estimator import run_apollo_estimation, run_apollo_ll_evaluation
 from env.apollo.generator import ApolloGenerator
 from inference import (
     evaluate_pareto_held_out,
     run_zero_shot_inference,
     split_task_dataset,
 )
+from inference.inference_zero_shot_learning import spec_key_to_apollo_spec
 from inference.inference_utils import (
     generate_episode_with_strategy,
     load_all_tasks,
@@ -212,6 +213,49 @@ def run_pareto_and_oos(
         strategy="boltzmann",
         extra_metadata=extra_metadata,
     )
+
+    if not pareto_df.empty:
+        estimate_pareto_final_specifications(
+            pareto_df=pareto_df,
+            runtime=results_df.attrs["runtime"],
+            train_task=train_task,
+            test_task=test_task,
+            case_name=output_dir.name,
+        )
+
+
+def estimate_pareto_final_specifications(
+    pareto_df: pd.DataFrame,
+    runtime,
+    train_task: Task,
+    test_task: Task,
+    case_name: str,
+) -> None:
+    """Estimate all Pareto-front models on 80% train and evaluate frozen OOS-LL on 20% test."""
+    final_root = PROJECT_ROOT / "inference" / "final_specifications"
+    train_out_dir = final_root / f"dataset_23_{case_name}_train_80"
+    test_out_dir = final_root / f"dataset_23_{case_name}_test_20"
+    key_col = "specification_key" if "specification_key" in pareto_df.columns else "specification"
+
+    for spec_key in pareto_df[key_col].dropna().astype(str).unique():
+        apollo_spec = spec_key_to_apollo_spec(spec_key, runtime=runtime, task=train_task)
+        _, trained_beta = run_apollo_estimation(
+            task=train_task,
+            apollo_specification=apollo_spec,
+            output_directory=train_out_dir,
+            info=False,
+            save=True,
+            save_summary_file=True,
+            return_estimates=True,
+        )
+        run_apollo_ll_evaluation(
+            task=test_task,
+            apollo_specification=apollo_spec,
+            trained_beta=trained_beta,
+            output_directory=test_out_dir,
+            info=False,
+            save_summary_file=True,
+        )
 
 
 def adapt_trainer_few_shot(
