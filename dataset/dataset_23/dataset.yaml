@@ -1,0 +1,172 @@
+id: RESP_ID
+choice: CHOICE
+panel: true
+alternatives:
+  left:
+    id: 1
+    avail: av_1
+  right:
+    id: 2
+    avail: av_2
+attributes:
+  time:
+    id: 2
+    mapping:
+      left: TIME_MIN_L
+      right: TIME_MIN_R
+  cost:
+    id: 3
+    mapping:
+      left: COST_L
+      right: COST_R
+covariates:
+  gender:
+    id: 1
+    source: GENDER_COMB
+    type: categorical
+    levels:
+      - 1
+      - 2
+  income:
+    id: 2
+    source: INCOME_COMB_CAT
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  age:
+    id: 3
+    source: AGE_COMB_CAT
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+  purpose:
+    id: 4
+    source: PURPOSE3
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+  education:
+    id: 7
+    source: EDU_COMB
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+  peak:
+    id: null
+    source: PEAK
+    type: categorical
+    levels:
+      - 0
+      - 1
+  work_situation:
+    id: null
+    source: WORK_SITUATION_COMB
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+  zzp:
+    id: null
+    source: ZZP_COMB
+    type: categorical
+    levels:
+      - 0
+      - 1
+  hh_size:
+    id: null
+    source: HHSIZE_COMB
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+  has_incval:
+    id: null
+    source: HAS_INCVAL
+    type: categorical
+    levels:
+      - 0
+      - 1
+  is_refbased:
+    id: null
+    source: IS_REFBASED
+    type: categorical
+    levels:
+      - 0
+      - 1
+  recruitment_type:
+    id: null
+    source: RECRUITMENTTYPE
+    type: categorical
+    levels:
+      - 1
+      - 2
+  freq_au_ov_active:
+    id: null
+    source: FREQ_AU_OV_ACTIVE
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  delay:
+    id: null
+    source: DELAY
+    type: categorical
+    levels:
+      - 1
+      - 2
+  activity_orig:
+    id: null
+    source: ACTIVITY_ORIG
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+  activity_dest:
+    id: null
+    source: ACTIVITY_DEST
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+path_choice_dataset: choice_data.csv
+rewards_path: rewards
+ll_null: null
+ll_linear: null
+n_obs: null
+df_name: KiM2024_SP1_Car_v10
