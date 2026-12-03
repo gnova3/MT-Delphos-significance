@@ -1,0 +1,176 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : linear_additive
+Model description                           : Linear additive MNL
+Model run at                                : 2026-12-02 11:37:03.649656
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -2704.656751
+     reciprocal of condition number         : 0.00672169
+Number of individuals                       : 1868
+Number of rows in database                  : 14944
+Number of modelled outcomes                 : 14944
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -10358.39
+LL at equal shares, LL(0)                   : -10358.39
+LL at observed shares, LL(C)                : -10358.39
+LL(final)                                   : -7866.18
+Rho-squared vs equal shares                  :  0.2406 
+Adj.Rho-squared vs equal shares              :  0.2403 
+Rho-squared vs observed shares               :  0.2406 
+Adj.Rho-squared vs observed shares           :  0.2404 
+AIC                                         :  15738.36 
+BIC                                         :  15761.19 
+
+Estimated parameters                        : 3
+Time taken (hh:mm:ss)                       :  00:00:0.83 
+     pre-estimation                         :  00:00:0.19 
+     estimation                             :  00:00:0.46 
+     post-estimation                        :  00:00:0.18 
+Iterations                                  :  15  
+
+Unconstrained optimisation.
+
+Estimates:
+          Estimate        s.e.   t.rat.(0)    Rob.s.e. Rob.t.rat.(0)
+asc_a     0.007875    0.019228      0.4096    0.019051        0.4134
+asc_b     0.000000          NA          NA          NA            NA
+b_time   -0.087208    0.002271    -38.4038    0.004685      -18.6132
+b_cost   -0.508661    0.011354    -44.8000    0.035651      -14.2678
+
+
+Overview of choices for MNL model component :
+                                        L        R
+Times available                  14944.00 14944.00
+Times chosen                      7473.00  7471.00
+Percentage chosen overall           50.01    49.99
+Percentage chosen when available    50.01    49.99
+
+
+
+Classical covariance matrix:
+             asc_a      b_time      b_cost
+asc_a   3.6973e-04  -2.389e-07  -1.219e-06
+b_time  -2.389e-07   5.157e-06   1.838e-05
+b_cost  -1.219e-06   1.838e-05  1.2891e-04
+
+Robust covariance matrix:
+             asc_a      b_time      b_cost
+asc_a   3.6293e-04  -5.422e-06  -2.318e-05
+b_time  -5.422e-06   2.195e-05  1.3579e-04
+b_cost  -2.318e-05  1.3579e-04    0.001271
+
+Classical correlation matrix:
+             asc_a      b_time      b_cost
+asc_a     1.000000   -0.005472   -0.005585
+b_time   -0.005472    1.000000    0.712786
+b_cost   -0.005585    0.712786    1.000000
+
+Robust correlation matrix:
+             asc_a      b_time      b_cost
+asc_a      1.00000    -0.06075    -0.03413
+b_time    -0.06075     1.00000     0.81292
+b_cost    -0.03413     0.81292     1.00000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 700018         0.000989112
+ 700997         0.005949488
+ 700138         0.022457579
+ 700116         0.022725223
+ 604537         0.024849031
+ 603663         0.036963034
+ 700288         0.045381282
+ 700022         0.064310190
+ 700084         0.069702938
+ 601761         0.072128065
+ 700610         0.087443436
+ 700503         0.089181867
+ 602464         0.089443162
+ 700120         0.091533678
+ 700011         0.097366904
+ 603646         0.102633405
+ 605392         0.109548379
+ 600979         0.129373822
+ 700140         0.142490365
+ 700273         0.148638384
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                
+modelName              "linear_additive"    
+modelDescr             "Linear additive MNL"
+indivID                "RESP_ID"            
+outputDirectory        "output/"            
+panelData              "TRUE"               
+nCores                 "1"                  
+debug                  "FALSE"              
+workInLogs             "FALSE"              
+seed                   "13"                 
+mixing                 "FALSE"              
+HB                     "FALSE"              
+noValidation           "FALSE"              
+noDiagnostics          "FALSE"              
+calculateLLC           "TRUE"               
+analyticHessian        "FALSE"              
+dropLoopExpansion      "FALSE"              
+dropRedefCheck         "FALSE"              
+memorySaver            "FALSE"              
+analyticGrad           "TRUE"               
+analyticGrad_manualSet "FALSE"              
+overridePanel          "FALSE"              
+preventOverridePanel   "FALSE"              
+noModification         "FALSE"              
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function(
+    apollo_beta,
+    apollo_inputs,
+    functionality = "estimate"
+) {
+  
+  apollo_attach(apollo_beta, apollo_inputs)
+  on.exit(apollo_detach(apollo_beta, apollo_inputs))
+  
+  P = list()
+  
+  # Utility functions
+  V = list()
+  
+  V[["L"]] = asc_a + b_time * TIME_MIN_L + b_cost * COST_L
+  V[["R"]] = asc_b + b_time * TIME_MIN_R + b_cost * COST_R
+  
+  # MNL settings
+  mnl_settings = list(
+    alternatives = c(L = 1, R = 2),
+    avail = list(L = av_1, R = av_2),
+    choiceVar = CHOICE,
+    utilities = V
+  )
+  
+  # Choice probabilities
+  P[["model"]] = apollo_mnl(mnl_settings, functionality)
+  
+  # Panel likelihood
+  P = apollo_panelProd(P, apollo_inputs, functionality)
+  
+  P = apollo_prepareProb(P, apollo_inputs, functionality)
+  
+  return(P)
+}

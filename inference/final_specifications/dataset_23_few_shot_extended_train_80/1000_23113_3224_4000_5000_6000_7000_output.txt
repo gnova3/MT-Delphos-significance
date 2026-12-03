@@ -1,0 +1,529 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_23113_3224_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 17:11:14.715326
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -8.235546
+     reciprocal of condition number         : 0.000165092
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -5387.9
+Rho-squared vs equal shares                  :  0.3496 
+Adj.Rho-squared vs equal shares              :  0.3486 
+Rho-squared vs observed shares               :  0.3496 
+Adj.Rho-squared vs observed shares           :  0.3487 
+AIC                                         :  10793.81 
+BIC                                         :  10860.31 
+
+Estimated parameters                        : 9
+Time taken (hh:mm:ss)                       :  00:00:2.19 
+     pre-estimation                         :  00:00:0.22 
+     estimation                             :  00:00:0.68 
+     post-estimation                        :  00:00:1.29 
+Iterations                                  :  18  
+
+Unconstrained optimisation.
+
+Estimates:
+                                        Estimate        s.e.   t.rat.(0)
+L_time                                    0.5114     0.02680      19.085
+b_time_generic_box_cox_is_refbased_0     -0.7516     0.08344      -9.008
+b_time_generic_box_cox_is_refbased_1     -0.7348     0.08486      -8.659
+b_left_cost_log_purpose_1                -6.9306     0.19482     -35.574
+b_left_cost_log_purpose_2                -3.7888     0.12187     -31.089
+b_left_cost_log_purpose_3                -8.2635     0.23150     -35.696
+b_right_cost_log_purpose_1               -6.9545     0.19489     -35.683
+b_right_cost_log_purpose_2               -3.7908     0.12258     -30.926
+b_right_cost_log_purpose_3               -8.2798     0.23230     -35.642
+                                        Rob.s.e. Rob.t.rat.(0)
+L_time                                   0.04565        11.201
+b_time_generic_box_cox_is_refbased_0     0.13419        -5.601
+b_time_generic_box_cox_is_refbased_1     0.13695        -5.366
+b_left_cost_log_purpose_1                0.35311       -19.627
+b_left_cost_log_purpose_2                0.21543       -17.587
+b_left_cost_log_purpose_3                0.42998       -19.219
+b_right_cost_log_purpose_1               0.35279       -19.713
+b_right_cost_log_purpose_2               0.21848       -17.351
+b_right_cost_log_purpose_3               0.43110       -19.206
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                                                                   L_time
+L_time                                                         7.1799e-04
+b_time_generic_box_cox_is_refbased_0                             0.002149
+b_time_generic_box_cox_is_refbased_1                             0.002174
+b_left_cost_log_purpose_1                                      9.1576e-04
+b_left_cost_log_purpose_2                                     -1.5156e-04
+b_left_cost_log_purpose_3                                     -4.1128e-04
+b_right_cost_log_purpose_1                                     9.1710e-04
+b_right_cost_log_purpose_2                                    -1.4634e-04
+b_right_cost_log_purpose_3                                    -4.1215e-04
+                                     b_time_generic_box_cox_is_refbased_0
+L_time                                                           0.002149
+b_time_generic_box_cox_is_refbased_0                             0.006962
+b_time_generic_box_cox_is_refbased_1                             0.006684
+b_left_cost_log_purpose_1                                        0.004296
+b_left_cost_log_purpose_2                                      5.5759e-04
+b_left_cost_log_purpose_3                                      8.0235e-04
+b_right_cost_log_purpose_1                                       0.004296
+b_right_cost_log_purpose_2                                     5.6757e-04
+b_right_cost_log_purpose_3                                     8.0753e-04
+                                     b_time_generic_box_cox_is_refbased_1
+L_time                                                           0.002174
+b_time_generic_box_cox_is_refbased_0                             0.006684
+b_time_generic_box_cox_is_refbased_1                             0.007201
+b_left_cost_log_purpose_1                                        0.004718
+b_left_cost_log_purpose_2                                      6.4148e-04
+b_left_cost_log_purpose_3                                        0.001490
+b_right_cost_log_purpose_1                                       0.004727
+b_right_cost_log_purpose_2                                     6.6412e-04
+b_right_cost_log_purpose_3                                       0.001493
+                                                b_left_cost_log_purpose_1
+L_time                                                         9.1576e-04
+b_time_generic_box_cox_is_refbased_0                             0.004296
+b_time_generic_box_cox_is_refbased_1                             0.004718
+b_left_cost_log_purpose_1                                        0.037956
+b_left_cost_log_purpose_2                                        0.004699
+b_left_cost_log_purpose_3                                        0.010645
+b_right_cost_log_purpose_1                                       0.037783
+b_right_cost_log_purpose_2                                       0.004712
+b_right_cost_log_purpose_3                                       0.010674
+                                                b_left_cost_log_purpose_2
+L_time                                                        -1.5156e-04
+b_time_generic_box_cox_is_refbased_0                           5.5759e-04
+b_time_generic_box_cox_is_refbased_1                           6.4148e-04
+b_left_cost_log_purpose_1                                        0.004699
+b_left_cost_log_purpose_2                                        0.014852
+b_left_cost_log_purpose_3                                        0.006744
+b_right_cost_log_purpose_1                                       0.004700
+b_right_cost_log_purpose_2                                       0.014694
+b_right_cost_log_purpose_3                                       0.006763
+                                                b_left_cost_log_purpose_3
+L_time                                                        -4.1128e-04
+b_time_generic_box_cox_is_refbased_0                           8.0235e-04
+b_time_generic_box_cox_is_refbased_1                             0.001490
+b_left_cost_log_purpose_1                                        0.010645
+b_left_cost_log_purpose_2                                        0.006744
+b_left_cost_log_purpose_3                                        0.053590
+b_right_cost_log_purpose_1                                       0.010652
+b_right_cost_log_purpose_2                                       0.006751
+b_right_cost_log_purpose_3                                       0.053632
+                                               b_right_cost_log_purpose_1
+L_time                                                         9.1710e-04
+b_time_generic_box_cox_is_refbased_0                             0.004296
+b_time_generic_box_cox_is_refbased_1                             0.004727
+b_left_cost_log_purpose_1                                        0.037783
+b_left_cost_log_purpose_2                                        0.004700
+b_left_cost_log_purpose_3                                        0.010652
+b_right_cost_log_purpose_1                                       0.037984
+b_right_cost_log_purpose_2                                       0.004713
+b_right_cost_log_purpose_3                                       0.010682
+                                               b_right_cost_log_purpose_2
+L_time                                                        -1.4634e-04
+b_time_generic_box_cox_is_refbased_0                           5.6757e-04
+b_time_generic_box_cox_is_refbased_1                           6.6412e-04
+b_left_cost_log_purpose_1                                        0.004712
+b_left_cost_log_purpose_2                                        0.014694
+b_left_cost_log_purpose_3                                        0.006751
+b_right_cost_log_purpose_1                                       0.004713
+b_right_cost_log_purpose_2                                       0.015026
+b_right_cost_log_purpose_3                                       0.006770
+                                               b_right_cost_log_purpose_3
+L_time                                                        -4.1215e-04
+b_time_generic_box_cox_is_refbased_0                           8.0753e-04
+b_time_generic_box_cox_is_refbased_1                             0.001493
+b_left_cost_log_purpose_1                                        0.010674
+b_left_cost_log_purpose_2                                        0.006763
+b_left_cost_log_purpose_3                                        0.053632
+b_right_cost_log_purpose_1                                       0.010682
+b_right_cost_log_purpose_2                                       0.006770
+b_right_cost_log_purpose_3                                       0.053964
+
+Robust covariance matrix:
+                                                                   L_time
+L_time                                                           0.002084
+b_time_generic_box_cox_is_refbased_0                             0.005928
+b_time_generic_box_cox_is_refbased_1                             0.006075
+b_left_cost_log_purpose_1                                        0.002414
+b_left_cost_log_purpose_2                                     -1.4843e-04
+b_left_cost_log_purpose_3                                      9.2668e-04
+b_right_cost_log_purpose_1                                       0.002407
+b_right_cost_log_purpose_2                                    -1.7784e-04
+b_right_cost_log_purpose_3                                     9.4795e-04
+                                     b_time_generic_box_cox_is_refbased_0
+L_time                                                           0.005928
+b_time_generic_box_cox_is_refbased_0                             0.018007
+b_time_generic_box_cox_is_refbased_1                             0.017778
+b_left_cost_log_purpose_1                                        0.011646
+b_left_cost_log_purpose_2                                        0.002522
+b_left_cost_log_purpose_3                                        0.007089
+b_right_cost_log_purpose_1                                       0.011633
+b_right_cost_log_purpose_2                                       0.002471
+b_right_cost_log_purpose_3                                       0.007166
+                                     b_time_generic_box_cox_is_refbased_1
+L_time                                                           0.006075
+b_time_generic_box_cox_is_refbased_0                             0.017778
+b_time_generic_box_cox_is_refbased_1                             0.018754
+b_left_cost_log_purpose_1                                        0.011230
+b_left_cost_log_purpose_2                                        0.001931
+b_left_cost_log_purpose_3                                        0.009942
+b_right_cost_log_purpose_1                                       0.011231
+b_right_cost_log_purpose_2                                       0.001868
+b_right_cost_log_purpose_3                                       0.010028
+                                                b_left_cost_log_purpose_1
+L_time                                                           0.002414
+b_time_generic_box_cox_is_refbased_0                             0.011646
+b_time_generic_box_cox_is_refbased_1                             0.011230
+b_left_cost_log_purpose_1                                        0.124688
+b_left_cost_log_purpose_2                                        0.013733
+b_left_cost_log_purpose_3                                        0.031646
+b_right_cost_log_purpose_1                                       0.124373
+b_right_cost_log_purpose_2                                       0.013835
+b_right_cost_log_purpose_3                                       0.031770
+                                                b_left_cost_log_purpose_2
+L_time                                                        -1.4843e-04
+b_time_generic_box_cox_is_refbased_0                             0.002522
+b_time_generic_box_cox_is_refbased_1                             0.001931
+b_left_cost_log_purpose_1                                        0.013733
+b_left_cost_log_purpose_2                                        0.046409
+b_left_cost_log_purpose_3                                        0.016651
+b_right_cost_log_purpose_1                                       0.013771
+b_right_cost_log_purpose_2                                       0.046857
+b_right_cost_log_purpose_3                                       0.016701
+                                                b_left_cost_log_purpose_3
+L_time                                                         9.2668e-04
+b_time_generic_box_cox_is_refbased_0                             0.007089
+b_time_generic_box_cox_is_refbased_1                             0.009942
+b_left_cost_log_purpose_1                                        0.031646
+b_left_cost_log_purpose_2                                        0.016651
+b_left_cost_log_purpose_3                                        0.184880
+b_right_cost_log_purpose_1                                       0.031783
+b_right_cost_log_purpose_2                                       0.016926
+b_right_cost_log_purpose_3                                       0.185212
+                                               b_right_cost_log_purpose_1
+L_time                                                           0.002407
+b_time_generic_box_cox_is_refbased_0                             0.011633
+b_time_generic_box_cox_is_refbased_1                             0.011231
+b_left_cost_log_purpose_1                                        0.124373
+b_left_cost_log_purpose_2                                        0.013771
+b_left_cost_log_purpose_3                                        0.031783
+b_right_cost_log_purpose_1                                       0.124458
+b_right_cost_log_purpose_2                                       0.013873
+b_right_cost_log_purpose_3                                       0.031907
+                                               b_right_cost_log_purpose_2
+L_time                                                        -1.7784e-04
+b_time_generic_box_cox_is_refbased_0                             0.002471
+b_time_generic_box_cox_is_refbased_1                             0.001868
+b_left_cost_log_purpose_1                                        0.013835
+b_left_cost_log_purpose_2                                        0.046857
+b_left_cost_log_purpose_3                                        0.016926
+b_right_cost_log_purpose_1                                       0.013873
+b_right_cost_log_purpose_2                                       0.047735
+b_right_cost_log_purpose_3                                       0.016977
+                                               b_right_cost_log_purpose_3
+L_time                                                         9.4795e-04
+b_time_generic_box_cox_is_refbased_0                             0.007166
+b_time_generic_box_cox_is_refbased_1                             0.010028
+b_left_cost_log_purpose_1                                        0.031770
+b_left_cost_log_purpose_2                                        0.016701
+b_left_cost_log_purpose_3                                        0.185212
+b_right_cost_log_purpose_1                                       0.031907
+b_right_cost_log_purpose_2                                       0.016977
+b_right_cost_log_purpose_3                                       0.185851
+
+Classical correlation matrix:
+                                                                   L_time
+L_time                                                            1.00000
+b_time_generic_box_cox_is_refbased_0                              0.96102
+b_time_generic_box_cox_is_refbased_1                              0.95604
+b_left_cost_log_purpose_1                                         0.17542
+b_left_cost_log_purpose_2                                        -0.04641
+b_left_cost_log_purpose_3                                        -0.06630
+b_right_cost_log_purpose_1                                        0.17561
+b_right_cost_log_purpose_2                                       -0.04455
+b_right_cost_log_purpose_3                                       -0.06621
+                                     b_time_generic_box_cox_is_refbased_0
+L_time                                                            0.96102
+b_time_generic_box_cox_is_refbased_0                              1.00000
+b_time_generic_box_cox_is_refbased_1                              0.94399
+b_left_cost_log_purpose_1                                         0.26428
+b_left_cost_log_purpose_2                                         0.05483
+b_left_cost_log_purpose_3                                         0.04154
+b_right_cost_log_purpose_1                                        0.26417
+b_right_cost_log_purpose_2                                        0.05549
+b_right_cost_log_purpose_3                                        0.04166
+                                     b_time_generic_box_cox_is_refbased_1
+L_time                                                            0.95604
+b_time_generic_box_cox_is_refbased_0                              0.94399
+b_time_generic_box_cox_is_refbased_1                              1.00000
+b_left_cost_log_purpose_1                                         0.28539
+b_left_cost_log_purpose_2                                         0.06203
+b_left_cost_log_purpose_3                                         0.07587
+b_right_cost_log_purpose_1                                        0.28584
+b_right_cost_log_purpose_2                                        0.06385
+b_right_cost_log_purpose_3                                        0.07576
+                                                b_left_cost_log_purpose_1
+L_time                                                             0.1754
+b_time_generic_box_cox_is_refbased_0                               0.2643
+b_time_generic_box_cox_is_refbased_1                               0.2854
+b_left_cost_log_purpose_1                                          1.0000
+b_left_cost_log_purpose_2                                          0.1979
+b_left_cost_log_purpose_3                                          0.2360
+b_right_cost_log_purpose_1                                         0.9951
+b_right_cost_log_purpose_2                                         0.1973
+b_right_cost_log_purpose_3                                         0.2359
+                                                b_left_cost_log_purpose_2
+L_time                                                           -0.04641
+b_time_generic_box_cox_is_refbased_0                              0.05483
+b_time_generic_box_cox_is_refbased_1                              0.06203
+b_left_cost_log_purpose_1                                         0.19793
+b_left_cost_log_purpose_2                                         1.00000
+b_left_cost_log_purpose_3                                         0.23904
+b_right_cost_log_purpose_1                                        0.19789
+b_right_cost_log_purpose_2                                        0.98360
+b_right_cost_log_purpose_3                                        0.23889
+                                                b_left_cost_log_purpose_3
+L_time                                                           -0.06630
+b_time_generic_box_cox_is_refbased_0                              0.04154
+b_time_generic_box_cox_is_refbased_1                              0.07587
+b_left_cost_log_purpose_1                                         0.23602
+b_left_cost_log_purpose_2                                         0.23904
+b_left_cost_log_purpose_3                                         1.00000
+b_right_cost_log_purpose_1                                        0.23610
+b_right_cost_log_purpose_2                                        0.23792
+b_right_cost_log_purpose_3                                        0.99731
+                                               b_right_cost_log_purpose_1
+L_time                                                             0.1756
+b_time_generic_box_cox_is_refbased_0                               0.2642
+b_time_generic_box_cox_is_refbased_1                               0.2858
+b_left_cost_log_purpose_1                                          0.9951
+b_left_cost_log_purpose_2                                          0.1979
+b_left_cost_log_purpose_3                                          0.2361
+b_right_cost_log_purpose_1                                         1.0000
+b_right_cost_log_purpose_2                                         0.1973
+b_right_cost_log_purpose_3                                         0.2359
+                                               b_right_cost_log_purpose_2
+L_time                                                           -0.04455
+b_time_generic_box_cox_is_refbased_0                              0.05549
+b_time_generic_box_cox_is_refbased_1                              0.06385
+b_left_cost_log_purpose_1                                         0.19730
+b_left_cost_log_purpose_2                                         0.98360
+b_left_cost_log_purpose_3                                         0.23792
+b_right_cost_log_purpose_1                                        0.19727
+b_right_cost_log_purpose_2                                        1.00000
+b_right_cost_log_purpose_3                                        0.23776
+                                               b_right_cost_log_purpose_3
+L_time                                                           -0.06621
+b_time_generic_box_cox_is_refbased_0                              0.04166
+b_time_generic_box_cox_is_refbased_1                              0.07576
+b_left_cost_log_purpose_1                                         0.23585
+b_left_cost_log_purpose_2                                         0.23889
+b_left_cost_log_purpose_3                                         0.99731
+b_right_cost_log_purpose_1                                        0.23593
+b_right_cost_log_purpose_2                                        0.23776
+b_right_cost_log_purpose_3                                        1.00000
+
+Robust correlation matrix:
+                                                                   L_time
+L_time                                                            1.00000
+b_time_generic_box_cox_is_refbased_0                              0.96761
+b_time_generic_box_cox_is_refbased_1                              0.97166
+b_left_cost_log_purpose_1                                         0.14973
+b_left_cost_log_purpose_2                                        -0.01509
+b_left_cost_log_purpose_3                                         0.04721
+b_right_cost_log_purpose_1                                        0.14945
+b_right_cost_log_purpose_2                                       -0.01783
+b_right_cost_log_purpose_3                                        0.04816
+                                     b_time_generic_box_cox_is_refbased_0
+L_time                                                            0.96761
+b_time_generic_box_cox_is_refbased_0                              1.00000
+b_time_generic_box_cox_is_refbased_1                              0.96743
+b_left_cost_log_purpose_1                                         0.24577
+b_left_cost_log_purpose_2                                         0.08724
+b_left_cost_log_purpose_3                                         0.12286
+b_right_cost_log_purpose_1                                        0.24573
+b_right_cost_log_purpose_2                                        0.08427
+b_right_cost_log_purpose_3                                        0.12388
+                                     b_time_generic_box_cox_is_refbased_1
+L_time                                                            0.97166
+b_time_generic_box_cox_is_refbased_0                              0.96743
+b_time_generic_box_cox_is_refbased_1                              1.00000
+b_left_cost_log_purpose_1                                         0.23223
+b_left_cost_log_purpose_2                                         0.06545
+b_left_cost_log_purpose_3                                         0.16884
+b_right_cost_log_purpose_1                                        0.23246
+b_right_cost_log_purpose_2                                        0.06242
+b_right_cost_log_purpose_3                                        0.16986
+                                                b_left_cost_log_purpose_1
+L_time                                                             0.1497
+b_time_generic_box_cox_is_refbased_0                               0.2458
+b_time_generic_box_cox_is_refbased_1                               0.2322
+b_left_cost_log_purpose_1                                          1.0000
+b_left_cost_log_purpose_2                                          0.1805
+b_left_cost_log_purpose_3                                          0.2084
+b_right_cost_log_purpose_1                                         0.9984
+b_right_cost_log_purpose_2                                         0.1793
+b_right_cost_log_purpose_3                                         0.2087
+                                                b_left_cost_log_purpose_2
+L_time                                                           -0.01509
+b_time_generic_box_cox_is_refbased_0                              0.08724
+b_time_generic_box_cox_is_refbased_1                              0.06545
+b_left_cost_log_purpose_1                                         0.18053
+b_left_cost_log_purpose_2                                         1.00000
+b_left_cost_log_purpose_3                                         0.17977
+b_right_cost_log_purpose_1                                        0.18120
+b_right_cost_log_purpose_2                                        0.99554
+b_right_cost_log_purpose_3                                        0.17983
+                                                b_left_cost_log_purpose_3
+L_time                                                            0.04721
+b_time_generic_box_cox_is_refbased_0                              0.12286
+b_time_generic_box_cox_is_refbased_1                              0.16884
+b_left_cost_log_purpose_1                                         0.20843
+b_left_cost_log_purpose_2                                         0.17977
+b_left_cost_log_purpose_3                                         1.00000
+b_right_cost_log_purpose_1                                        0.20953
+b_right_cost_log_purpose_2                                        0.18018
+b_right_cost_log_purpose_3                                        0.99918
+                                               b_right_cost_log_purpose_1
+L_time                                                             0.1495
+b_time_generic_box_cox_is_refbased_0                               0.2457
+b_time_generic_box_cox_is_refbased_1                               0.2325
+b_left_cost_log_purpose_1                                          0.9984
+b_left_cost_log_purpose_2                                          0.1812
+b_left_cost_log_purpose_3                                          0.2095
+b_right_cost_log_purpose_1                                         1.0000
+b_right_cost_log_purpose_2                                         0.1800
+b_right_cost_log_purpose_3                                         0.2098
+                                               b_right_cost_log_purpose_2
+L_time                                                           -0.01783
+b_time_generic_box_cox_is_refbased_0                              0.08427
+b_time_generic_box_cox_is_refbased_1                              0.06242
+b_left_cost_log_purpose_1                                         0.17933
+b_left_cost_log_purpose_2                                         0.99554
+b_left_cost_log_purpose_3                                         0.18018
+b_right_cost_log_purpose_1                                        0.17998
+b_right_cost_log_purpose_2                                        1.00000
+b_right_cost_log_purpose_3                                        0.18024
+                                               b_right_cost_log_purpose_3
+L_time                                                            0.04816
+b_time_generic_box_cox_is_refbased_0                              0.12388
+b_time_generic_box_cox_is_refbased_1                              0.16986
+b_left_cost_log_purpose_1                                         0.20870
+b_left_cost_log_purpose_2                                         0.17983
+b_left_cost_log_purpose_3                                         0.99918
+b_right_cost_log_purpose_1                                        0.20979
+b_right_cost_log_purpose_2                                        0.18024
+b_right_cost_log_purpose_3                                        1.00000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 600687          0.05162030
+ 602460          0.06747145
+ 602464          0.12234972
+ 605392          0.12376913
+ 605881          0.12766772
+ 603224          0.14249112
+ 701155          0.16054923
+ 700997          0.16558335
+ 700018          0.16560714
+ 606290          0.16799222
+ 603915          0.17444180
+ 600789          0.17928930
+ 606036          0.18012449
+ 603889          0.19217741
+ 601761          0.22059521
+ 700011          0.23034349
+ 604537          0.23359808
+ 604993          0.23461735
+ 701329          0.23641302
+ 602304          0.23752176
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                     
+modelName              "1000_23113_3224_4000_5000_6000_7000"                                                                     
+modelDescr             "MNL proposed by Delphos"                                                                                 
+indivID                "RESP_ID"                                                                                                 
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_extended_train_80/"
+debug                  "FALSE"                                                                                                   
+nCores                 "1"                                                                                                       
+workInLogs             "FALSE"                                                                                                   
+seed                   "13"                                                                                                      
+mixing                 "FALSE"                                                                                                   
+HB                     "FALSE"                                                                                                   
+noValidation           "FALSE"                                                                                                   
+noDiagnostics          "FALSE"                                                                                                   
+calculateLLC           "TRUE"                                                                                                    
+analyticHessian        "FALSE"                                                                                                   
+dropLoopExpansion      "FALSE"                                                                                                   
+dropRedefCheck         "FALSE"                                                                                                   
+memorySaver            "FALSE"                                                                                                   
+panelData              "TRUE"                                                                                                    
+analyticGrad           "TRUE"                                                                                                    
+analyticGrad_manualSet "FALSE"                                                                                                   
+overridePanel          "FALSE"                                                                                                   
+preventOverridePanel   "FALSE"                                                                                                   
+noModification         "FALSE"                                                                                                   
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic_box_cox_is_refbased_0 * (IS_REFBASED == 
+        0) * ((TIME_MIN_L^L_time - 1)/L_time) + b_time_generic_box_cox_is_refbased_1 * 
+        (IS_REFBASED == 1) * ((TIME_MIN_L^L_time - 1)/L_time) + 
+        b_left_cost_log_purpose_1 * (PURPOSE3 == 1) * log(1 + 
+            COST_L) + b_left_cost_log_purpose_2 * (PURPOSE3 == 
+        2) * log(1 + COST_L) + b_left_cost_log_purpose_3 * (PURPOSE3 == 
+        3) * log(1 + COST_L)
+    V[["right"]] <- b_time_generic_box_cox_is_refbased_0 * (IS_REFBASED == 
+        0) * ((TIME_MIN_R^L_time - 1)/L_time) + b_time_generic_box_cox_is_refbased_1 * 
+        (IS_REFBASED == 1) * ((TIME_MIN_R^L_time - 1)/L_time) + 
+        b_right_cost_log_purpose_1 * (PURPOSE3 == 1) * log(1 + 
+            COST_R) + b_right_cost_log_purpose_2 * (PURPOSE3 == 
+        2) * log(1 + COST_R) + b_right_cost_log_purpose_3 * (PURPOSE3 == 
+        3) * log(1 + COST_R)
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}

@@ -1,0 +1,327 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_2310_3314_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 16:25:28.651455
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -39.530477
+     reciprocal of condition number         : 0.000342011
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -5330.51
+Rho-squared vs equal shares                  :  0.3566 
+Adj.Rho-squared vs equal shares              :  0.3558 
+Rho-squared vs observed shares               :  0.3566 
+Adj.Rho-squared vs observed shares           :  0.356 
+AIC                                         :  10673.01 
+BIC                                         :  10717.34 
+
+Estimated parameters                        : 6
+Time taken (hh:mm:ss)                       :  00:00:2.67 
+     pre-estimation                         :  00:00:0.24 
+     estimation                             :  00:00:0.92 
+     post-estimation                        :  00:00:1.51 
+Iterations                                  :  17  
+
+Unconstrained optimisation.
+
+Estimates:
+                                    Estimate        s.e.   t.rat.(0)
+L_time                                0.7472     0.02765      27.023
+b_time_generic_box_cox               -0.3137     0.03643      -8.612
+L_cost                                0.4171     0.01586      26.292
+b_cost_generic_box_cox_purpose_1     -2.8601     0.10782     -26.527
+b_cost_generic_box_cox_purpose_2     -1.4777     0.06217     -23.769
+b_cost_generic_box_cox_purpose_3     -3.2454     0.12659     -25.638
+                                    Rob.s.e. Rob.t.rat.(0)
+L_time                               0.04630        16.140
+b_time_generic_box_cox               0.05650        -5.553
+L_cost                               0.02978        14.004
+b_cost_generic_box_cox_purpose_1     0.19510       -14.659
+b_cost_generic_box_cox_purpose_2     0.10546       -14.012
+b_cost_generic_box_cox_purpose_3     0.22042       -14.723
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                                                           L_time
+L_time                                                 7.6460e-04
+b_time_generic_box_cox                                 9.8195e-04
+L_cost                                                 2.1747e-04
+b_cost_generic_box_cox_purpose_1                         0.001338
+b_cost_generic_box_cox_purpose_2                       5.1494e-04
+b_cost_generic_box_cox_purpose_3                         0.001022
+                                           b_time_generic_box_cox
+L_time                                                 9.8195e-04
+b_time_generic_box_cox                                   0.001327
+L_cost                                                 2.5611e-04
+b_cost_generic_box_cox_purpose_1                         0.001915
+b_cost_generic_box_cox_purpose_2                       7.8031e-04
+b_cost_generic_box_cox_purpose_3                         0.001582
+                                                           L_cost
+L_time                                                 2.1747e-04
+b_time_generic_box_cox                                 2.5611e-04
+L_cost                                                 2.5166e-04
+b_cost_generic_box_cox_purpose_1                         0.001173
+b_cost_generic_box_cox_purpose_2                       6.8166e-04
+b_cost_generic_box_cox_purpose_3                         0.001458
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                   0.001338
+b_time_generic_box_cox                                   0.001915
+L_cost                                                   0.001173
+b_cost_generic_box_cox_purpose_1                         0.011624
+b_cost_generic_box_cox_purpose_2                         0.003991
+b_cost_generic_box_cox_purpose_3                         0.008574
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                 5.1494e-04
+b_time_generic_box_cox                                 7.8031e-04
+L_cost                                                 6.8166e-04
+b_cost_generic_box_cox_purpose_1                         0.003991
+b_cost_generic_box_cox_purpose_2                         0.003865
+b_cost_generic_box_cox_purpose_3                         0.005183
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                   0.001022
+b_time_generic_box_cox                                   0.001582
+L_cost                                                   0.001458
+b_cost_generic_box_cox_purpose_1                         0.008574
+b_cost_generic_box_cox_purpose_2                         0.005183
+b_cost_generic_box_cox_purpose_3                         0.016024
+
+Robust covariance matrix:
+                                                           L_time
+L_time                                                   0.002143
+b_time_generic_box_cox                                   0.002547
+L_cost                                                 7.5736e-04
+b_cost_generic_box_cox_purpose_1                         0.004038
+b_cost_generic_box_cox_purpose_2                         0.001303
+b_cost_generic_box_cox_purpose_3                         0.003460
+                                           b_time_generic_box_cox
+L_time                                                   0.002547
+b_time_generic_box_cox                                   0.003192
+L_cost                                                 8.2404e-04
+b_cost_generic_box_cox_purpose_1                         0.005371
+b_cost_generic_box_cox_purpose_2                         0.001944
+b_cost_generic_box_cox_purpose_3                         0.004792
+                                                           L_cost
+L_time                                                 7.5736e-04
+b_time_generic_box_cox                                 8.2404e-04
+L_cost                                                 8.8705e-04
+b_cost_generic_box_cox_purpose_1                         0.003938
+b_cost_generic_box_cox_purpose_2                         0.001903
+b_cost_generic_box_cox_purpose_3                         0.004715
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                   0.004038
+b_time_generic_box_cox                                   0.005371
+L_cost                                                   0.003938
+b_cost_generic_box_cox_purpose_1                         0.038065
+b_cost_generic_box_cox_purpose_2                         0.011392
+b_cost_generic_box_cox_purpose_3                         0.026597
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                   0.001303
+b_time_generic_box_cox                                   0.001944
+L_cost                                                   0.001903
+b_cost_generic_box_cox_purpose_1                         0.011392
+b_cost_generic_box_cox_purpose_2                         0.011122
+b_cost_generic_box_cox_purpose_3                         0.014099
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                   0.003460
+b_time_generic_box_cox                                   0.004792
+L_cost                                                   0.004715
+b_cost_generic_box_cox_purpose_1                         0.026597
+b_cost_generic_box_cox_purpose_2                         0.014099
+b_cost_generic_box_cox_purpose_3                         0.048586
+
+Classical correlation matrix:
+                                                           L_time
+L_time                                                     1.0000
+b_time_generic_box_cox                                     0.9748
+L_cost                                                     0.4958
+b_cost_generic_box_cox_purpose_1                           0.4488
+b_cost_generic_box_cox_purpose_2                           0.2995
+b_cost_generic_box_cox_purpose_3                           0.2921
+                                           b_time_generic_box_cox
+L_time                                                     0.9748
+b_time_generic_box_cox                                     1.0000
+L_cost                                                     0.4432
+b_cost_generic_box_cox_purpose_1                           0.4876
+b_cost_generic_box_cox_purpose_2                           0.3445
+b_cost_generic_box_cox_purpose_3                           0.3432
+                                                           L_cost
+L_time                                                     0.4958
+b_time_generic_box_cox                                     0.4432
+L_cost                                                     1.0000
+b_cost_generic_box_cox_purpose_1                           0.6855
+b_cost_generic_box_cox_purpose_2                           0.6911
+b_cost_generic_box_cox_purpose_3                           0.7259
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                     0.4488
+b_time_generic_box_cox                                     0.4876
+L_cost                                                     0.6855
+b_cost_generic_box_cox_purpose_1                           1.0000
+b_cost_generic_box_cox_purpose_2                           0.5954
+b_cost_generic_box_cox_purpose_3                           0.6282
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                     0.2995
+b_time_generic_box_cox                                     0.3445
+L_cost                                                     0.6911
+b_cost_generic_box_cox_purpose_1                           0.5954
+b_cost_generic_box_cox_purpose_2                           1.0000
+b_cost_generic_box_cox_purpose_3                           0.6586
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                     0.2921
+b_time_generic_box_cox                                     0.3432
+L_cost                                                     0.7259
+b_cost_generic_box_cox_purpose_1                           0.6282
+b_cost_generic_box_cox_purpose_2                           0.6586
+b_cost_generic_box_cox_purpose_3                           1.0000
+
+Robust correlation matrix:
+                                                           L_time
+L_time                                                     1.0000
+b_time_generic_box_cox                                     0.9739
+L_cost                                                     0.5493
+b_cost_generic_box_cox_purpose_1                           0.4471
+b_cost_generic_box_cox_purpose_2                           0.2669
+b_cost_generic_box_cox_purpose_3                           0.3391
+                                           b_time_generic_box_cox
+L_time                                                     0.9739
+b_time_generic_box_cox                                     1.0000
+L_cost                                                     0.4897
+b_cost_generic_box_cox_purpose_1                           0.4872
+b_cost_generic_box_cox_purpose_2                           0.3262
+b_cost_generic_box_cox_purpose_3                           0.3848
+                                                           L_cost
+L_time                                                     0.5493
+b_time_generic_box_cox                                     0.4897
+L_cost                                                     1.0000
+b_cost_generic_box_cox_purpose_1                           0.6777
+b_cost_generic_box_cox_purpose_2                           0.6058
+b_cost_generic_box_cox_purpose_3                           0.7182
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                     0.4471
+b_time_generic_box_cox                                     0.4872
+L_cost                                                     0.6777
+b_cost_generic_box_cox_purpose_1                           1.0000
+b_cost_generic_box_cox_purpose_2                           0.5537
+b_cost_generic_box_cox_purpose_3                           0.6185
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                     0.2669
+b_time_generic_box_cox                                     0.3262
+L_cost                                                     0.6058
+b_cost_generic_box_cox_purpose_1                           0.5537
+b_cost_generic_box_cox_purpose_2                           1.0000
+b_cost_generic_box_cox_purpose_3                           0.6065
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                     0.3391
+b_time_generic_box_cox                                     0.3848
+L_cost                                                     0.7182
+b_cost_generic_box_cox_purpose_1                           0.6185
+b_cost_generic_box_cox_purpose_2                           0.6065
+b_cost_generic_box_cox_purpose_3                           1.0000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 602464          0.07114014
+ 602460          0.07843560
+ 603224          0.09524463
+ 700018          0.09552848
+ 700997          0.10716312
+ 701155          0.11906983
+ 605392          0.11993785
+ 601761          0.12697272
+ 603663          0.14523883
+ 603915          0.15540247
+ 605881          0.15848018
+ 604537          0.16626284
+ 600687          0.16970535
+ 603242          0.17454535
+ 701326          0.18965421
+ 606036          0.19516647
+ 600789          0.19860671
+ 700134          0.21634233
+ 606290          0.21971647
+ 603889          0.22200424
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                 
+modelName              "1000_2310_3314_4000_5000_6000_7000"                                                                  
+modelDescr             "MNL proposed by Delphos"                                                                             
+indivID                "RESP_ID"                                                                                             
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_base_train_80/"
+debug                  "FALSE"                                                                                               
+nCores                 "1"                                                                                                   
+workInLogs             "FALSE"                                                                                               
+seed                   "13"                                                                                                  
+mixing                 "FALSE"                                                                                               
+HB                     "FALSE"                                                                                               
+noValidation           "FALSE"                                                                                               
+noDiagnostics          "FALSE"                                                                                               
+calculateLLC           "TRUE"                                                                                                
+analyticHessian        "FALSE"                                                                                               
+dropLoopExpansion      "FALSE"                                                                                               
+dropRedefCheck         "FALSE"                                                                                               
+memorySaver            "FALSE"                                                                                               
+panelData              "TRUE"                                                                                                
+analyticGrad           "TRUE"                                                                                                
+analyticGrad_manualSet "FALSE"                                                                                               
+overridePanel          "FALSE"                                                                                               
+preventOverridePanel   "FALSE"                                                                                               
+noModification         "FALSE"                                                                                               
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic_box_cox * ((TIME_MIN_L^L_time - 
+        1)/L_time) + b_cost_generic_box_cox_purpose_1 * (PURPOSE3 == 
+        1) * ((COST_L^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_2 * 
+        (PURPOSE3 == 2) * ((COST_L^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_3 * 
+        (PURPOSE3 == 3) * ((COST_L^L_cost - 1)/L_cost)
+    V[["right"]] <- b_time_generic_box_cox * ((TIME_MIN_R^L_time - 
+        1)/L_time) + b_cost_generic_box_cox_purpose_1 * (PURPOSE3 == 
+        1) * ((COST_R^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_2 * 
+        (PURPOSE3 == 2) * ((COST_R^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_3 * 
+        (PURPOSE3 == 3) * ((COST_R^L_cost - 1)/L_cost)
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}

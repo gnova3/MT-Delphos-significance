@@ -1,0 +1,157 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_2210_3110_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 17:11:06.278133
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -122.241753
+     reciprocal of condition number         : 0.0078895
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -6905.72
+Rho-squared vs equal shares                  :  0.1664 
+Adj.Rho-squared vs equal shares              :  0.1662 
+Rho-squared vs observed shares               :  0.1664 
+Adj.Rho-squared vs observed shares           :  0.1663 
+AIC                                         :  13815.44 
+BIC                                         :  13830.21 
+
+Estimated parameters                        : 2
+Time taken (hh:mm:ss)                       :  00:00:0.31 
+     pre-estimation                         :  00:00:0.07 
+     estimation                             :  00:00:0.07 
+     post-estimation                        :  00:00:0.18 
+Iterations                                  :  13  
+
+Unconstrained optimisation.
+
+Estimates:
+                      Estimate        s.e.   t.rat.(0)    Rob.s.e.
+b_time_generic_log     -2.6216    0.090326      -29.02     0.13410
+b_cost_generic         -0.3341    0.009287      -35.97     0.02825
+                   Rob.t.rat.(0)
+b_time_generic_log        -19.55
+b_cost_generic            -11.82
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                   b_time_generic_log     b_cost_generic
+b_time_generic_log           0.008159         4.1914e-04
+b_cost_generic             4.1914e-04          8.624e-05
+
+Robust covariance matrix:
+                   b_time_generic_log     b_cost_generic
+b_time_generic_log           0.017982           0.002600
+b_cost_generic               0.002600         7.9810e-04
+
+Classical correlation matrix:
+                   b_time_generic_log     b_cost_generic
+b_time_generic_log             1.0000             0.4997
+b_cost_generic                 0.4997             1.0000
+
+Robust correlation matrix:
+                   b_time_generic_log     b_cost_generic
+b_time_generic_log             1.0000             0.6864
+b_cost_generic                 0.6864             1.0000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 700018          0.00420371
+ 700997          0.02526335
+ 700084          0.03279170
+ 603663          0.03907470
+ 700138          0.04813937
+ 700116          0.05080887
+ 604537          0.05790856
+ 700022          0.09062380
+ 603646          0.09571946
+ 600765          0.13124901
+ 700681          0.13284486
+ 701475          0.14853921
+ 700011          0.14874898
+ 700610          0.15274536
+ 701155          0.15796805
+ 600979          0.16186475
+ 700503          0.16293465
+ 601660          0.17070917
+ 606251          0.18129063
+ 700273          0.18384020
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                     
+modelName              "1000_2210_3110_4000_5000_6000_7000"                                                                      
+modelDescr             "MNL proposed by Delphos"                                                                                 
+indivID                "RESP_ID"                                                                                                 
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_extended_train_80/"
+debug                  "FALSE"                                                                                                   
+nCores                 "1"                                                                                                       
+workInLogs             "FALSE"                                                                                                   
+seed                   "13"                                                                                                      
+mixing                 "FALSE"                                                                                                   
+HB                     "FALSE"                                                                                                   
+noValidation           "FALSE"                                                                                                   
+noDiagnostics          "FALSE"                                                                                                   
+calculateLLC           "TRUE"                                                                                                    
+analyticHessian        "FALSE"                                                                                                   
+dropLoopExpansion      "FALSE"                                                                                                   
+dropRedefCheck         "FALSE"                                                                                                   
+memorySaver            "FALSE"                                                                                                   
+panelData              "TRUE"                                                                                                    
+analyticGrad           "TRUE"                                                                                                    
+analyticGrad_manualSet "FALSE"                                                                                                   
+overridePanel          "FALSE"                                                                                                   
+preventOverridePanel   "FALSE"                                                                                                   
+noModification         "FALSE"                                                                                                   
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic_log * log(1 + TIME_MIN_L) + 
+        b_cost_generic * COST_L
+    V[["right"]] <- b_time_generic_log * log(1 + TIME_MIN_R) + 
+        b_cost_generic * COST_R
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}

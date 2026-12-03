@@ -1,0 +1,275 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_2110_3314_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 16:25:10.18901
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -57.687845
+     reciprocal of condition number         : 0.000191624
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -5370.09
+Rho-squared vs equal shares                  :  0.3518 
+Adj.Rho-squared vs equal shares              :  0.3512 
+Rho-squared vs observed shares               :  0.3518 
+Adj.Rho-squared vs observed shares           :  0.3513 
+AIC                                         :  10750.18 
+BIC                                         :  10787.13 
+
+Estimated parameters                        : 5
+Time taken (hh:mm:ss)                       :  00:00:1.81 
+     pre-estimation                         :  00:00:0.22 
+     estimation                             :  00:00:0.73 
+     post-estimation                        :  00:00:0.86 
+Iterations                                  :  17  
+
+Unconstrained optimisation.
+
+Estimates:
+                                    Estimate        s.e.   t.rat.(0)
+b_time_generic                       -0.1071    0.002889      -37.08
+L_cost                                0.4863    0.014540       33.45
+b_cost_generic_box_cox_purpose_1     -2.4266    0.084442      -28.74
+b_cost_generic_box_cox_purpose_2     -1.2988    0.053628      -24.22
+b_cost_generic_box_cox_purpose_3     -2.8767    0.110715      -25.98
+                                    Rob.s.e. Rob.t.rat.(0)
+b_time_generic                      0.005526        -19.38
+L_cost                              0.027214         17.87
+b_cost_generic_box_cox_purpose_1    0.151035        -16.07
+b_cost_generic_box_cox_purpose_2    0.092824        -13.99
+b_cost_generic_box_cox_purpose_3    0.185437        -15.51
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                                                   b_time_generic
+b_time_generic                                          8.344e-06
+L_cost                                                 -1.166e-05
+b_cost_generic_box_cox_purpose_1                        4.091e-05
+b_cost_generic_box_cox_purpose_2                        2.871e-05
+b_cost_generic_box_cox_purpose_3                        6.582e-05
+                                                           L_cost
+b_time_generic                                         -1.166e-05
+L_cost                                                 2.1140e-04
+b_cost_generic_box_cox_purpose_1                       7.5438e-04
+b_cost_generic_box_cox_purpose_2                       5.1798e-04
+b_cost_generic_box_cox_purpose_3                         0.001157
+                                 b_cost_generic_box_cox_purpose_1
+b_time_generic                                          4.091e-05
+L_cost                                                 7.5438e-04
+b_cost_generic_box_cox_purpose_1                         0.007131
+b_cost_generic_box_cox_purpose_2                         0.002462
+b_cost_generic_box_cox_purpose_3                         0.005517
+                                 b_cost_generic_box_cox_purpose_2
+b_time_generic                                          2.871e-05
+L_cost                                                 5.1798e-04
+b_cost_generic_box_cox_purpose_1                         0.002462
+b_cost_generic_box_cox_purpose_2                         0.002876
+b_cost_generic_box_cox_purpose_3                         0.003799
+                                 b_cost_generic_box_cox_purpose_3
+b_time_generic                                          6.582e-05
+L_cost                                                   0.001157
+b_cost_generic_box_cox_purpose_1                         0.005517
+b_cost_generic_box_cox_purpose_2                         0.003799
+b_cost_generic_box_cox_purpose_3                         0.012258
+
+Robust covariance matrix:
+                                                   b_time_generic
+b_time_generic                                          3.053e-05
+L_cost                                                 -5.235e-05
+b_cost_generic_box_cox_purpose_1                       1.2955e-04
+b_cost_generic_box_cox_purpose_2                       1.3686e-04
+b_cost_generic_box_cox_purpose_3                       1.6530e-04
+                                                           L_cost
+b_time_generic                                         -5.235e-05
+L_cost                                                 7.4062e-04
+b_cost_generic_box_cox_purpose_1                         0.002402
+b_cost_generic_box_cox_purpose_2                         0.001354
+b_cost_generic_box_cox_purpose_3                         0.003402
+                                 b_cost_generic_box_cox_purpose_1
+b_time_generic                                         1.2955e-04
+L_cost                                                   0.002402
+b_cost_generic_box_cox_purpose_1                         0.022811
+b_cost_generic_box_cox_purpose_2                         0.006915
+b_cost_generic_box_cox_purpose_3                         0.015511
+                                 b_cost_generic_box_cox_purpose_2
+b_time_generic                                         1.3686e-04
+L_cost                                                   0.001354
+b_cost_generic_box_cox_purpose_1                         0.006915
+b_cost_generic_box_cox_purpose_2                         0.008616
+b_cost_generic_box_cox_purpose_3                         0.009565
+                                 b_cost_generic_box_cox_purpose_3
+b_time_generic                                         1.6530e-04
+L_cost                                                   0.003402
+b_cost_generic_box_cox_purpose_1                         0.015511
+b_cost_generic_box_cox_purpose_2                         0.009565
+b_cost_generic_box_cox_purpose_3                         0.034387
+
+Classical correlation matrix:
+                                                   b_time_generic
+b_time_generic                                             1.0000
+L_cost                                                    -0.2775
+b_cost_generic_box_cox_purpose_1                           0.1677
+b_cost_generic_box_cox_purpose_2                           0.1854
+b_cost_generic_box_cox_purpose_3                           0.2058
+                                                           L_cost
+b_time_generic                                            -0.2775
+L_cost                                                     1.0000
+b_cost_generic_box_cox_purpose_1                           0.6144
+b_cost_generic_box_cox_purpose_2                           0.6643
+b_cost_generic_box_cox_purpose_3                           0.7187
+                                 b_cost_generic_box_cox_purpose_1
+b_time_generic                                             0.1677
+L_cost                                                     0.6144
+b_cost_generic_box_cox_purpose_1                           1.0000
+b_cost_generic_box_cox_purpose_2                           0.5437
+b_cost_generic_box_cox_purpose_3                           0.5901
+                                 b_cost_generic_box_cox_purpose_2
+b_time_generic                                             0.1854
+L_cost                                                     0.6643
+b_cost_generic_box_cox_purpose_1                           0.5437
+b_cost_generic_box_cox_purpose_2                           1.0000
+b_cost_generic_box_cox_purpose_3                           0.6398
+                                 b_cost_generic_box_cox_purpose_3
+b_time_generic                                             0.2058
+L_cost                                                     0.7187
+b_cost_generic_box_cox_purpose_1                           0.5901
+b_cost_generic_box_cox_purpose_2                           0.6398
+b_cost_generic_box_cox_purpose_3                           1.0000
+
+Robust correlation matrix:
+                                                   b_time_generic
+b_time_generic                                             1.0000
+L_cost                                                    -0.3481
+b_cost_generic_box_cox_purpose_1                           0.1552
+b_cost_generic_box_cox_purpose_2                           0.2668
+b_cost_generic_box_cox_purpose_3                           0.1613
+                                                           L_cost
+b_time_generic                                            -0.3481
+L_cost                                                     1.0000
+b_cost_generic_box_cox_purpose_1                           0.5845
+b_cost_generic_box_cox_purpose_2                           0.5362
+b_cost_generic_box_cox_purpose_3                           0.6742
+                                 b_cost_generic_box_cox_purpose_1
+b_time_generic                                             0.1552
+L_cost                                                     0.5845
+b_cost_generic_box_cox_purpose_1                           1.0000
+b_cost_generic_box_cox_purpose_2                           0.4932
+b_cost_generic_box_cox_purpose_3                           0.5538
+                                 b_cost_generic_box_cox_purpose_2
+b_time_generic                                             0.2668
+L_cost                                                     0.5362
+b_cost_generic_box_cox_purpose_1                           0.4932
+b_cost_generic_box_cox_purpose_2                           1.0000
+b_cost_generic_box_cox_purpose_3                           0.5557
+                                 b_cost_generic_box_cox_purpose_3
+b_time_generic                                             0.1613
+L_cost                                                     0.6742
+b_cost_generic_box_cox_purpose_1                           0.5538
+b_cost_generic_box_cox_purpose_2                           0.5557
+b_cost_generic_box_cox_purpose_3                           1.0000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 602464          0.04529496
+ 602460          0.08955357
+ 700997          0.09178076
+ 601761          0.09517707
+ 700018          0.09984875
+ 603224          0.10492862
+ 605392          0.12012722
+ 701155          0.13155770
+ 603663          0.13292807
+ 701471          0.14801890
+ 603915          0.14940534
+ 604537          0.15257304
+ 603242          0.15995259
+ 701326          0.16599527
+ 700134          0.17495516
+ 606313          0.17942402
+ 701157          0.18234193
+ 605881          0.18828594
+ 606036          0.19622311
+ 605801          0.20918251
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                 
+modelName              "1000_2110_3314_4000_5000_6000_7000"                                                                  
+modelDescr             "MNL proposed by Delphos"                                                                             
+indivID                "RESP_ID"                                                                                             
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_base_train_80/"
+debug                  "FALSE"                                                                                               
+nCores                 "1"                                                                                                   
+workInLogs             "FALSE"                                                                                               
+seed                   "13"                                                                                                  
+mixing                 "FALSE"                                                                                               
+HB                     "FALSE"                                                                                               
+noValidation           "FALSE"                                                                                               
+noDiagnostics          "FALSE"                                                                                               
+calculateLLC           "TRUE"                                                                                                
+analyticHessian        "FALSE"                                                                                               
+dropLoopExpansion      "FALSE"                                                                                               
+dropRedefCheck         "FALSE"                                                                                               
+memorySaver            "FALSE"                                                                                               
+panelData              "TRUE"                                                                                                
+analyticGrad           "TRUE"                                                                                                
+analyticGrad_manualSet "FALSE"                                                                                               
+overridePanel          "FALSE"                                                                                               
+preventOverridePanel   "FALSE"                                                                                               
+noModification         "FALSE"                                                                                               
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic * TIME_MIN_L + b_cost_generic_box_cox_purpose_1 * 
+        (PURPOSE3 == 1) * ((COST_L^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_2 * 
+        (PURPOSE3 == 2) * ((COST_L^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_3 * 
+        (PURPOSE3 == 3) * ((COST_L^L_cost - 1)/L_cost)
+    V[["right"]] <- b_time_generic * TIME_MIN_R + b_cost_generic_box_cox_purpose_1 * 
+        (PURPOSE3 == 1) * ((COST_R^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_2 * 
+        (PURPOSE3 == 2) * ((COST_R^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_3 * 
+        (PURPOSE3 == 3) * ((COST_R^L_cost - 1)/L_cost)
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}

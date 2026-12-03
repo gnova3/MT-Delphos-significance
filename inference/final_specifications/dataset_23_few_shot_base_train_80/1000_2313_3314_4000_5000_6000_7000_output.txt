@@ -1,0 +1,535 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_2313_3314_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 16:25:04.94883
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -38.197329
+     reciprocal of condition number         : 0.000393426
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -5296.91
+Rho-squared vs equal shares                  :  0.3606 
+Adj.Rho-squared vs equal shares              :  0.3595 
+Rho-squared vs observed shares               :  0.3606 
+Adj.Rho-squared vs observed shares           :  0.3597 
+AIC                                         :  10611.82 
+BIC                                         :  10678.32 
+
+Estimated parameters                        : 9
+Time taken (hh:mm:ss)                       :  00:00:5.1 
+     pre-estimation                         :  00:00:0.46 
+     estimation                             :  00:00:1.74 
+     post-estimation                        :  00:00:2.91 
+Iterations                                  :  19  
+
+Unconstrained optimisation.
+
+Estimates:
+                                    Estimate        s.e.   t.rat.(0)
+L_time                                0.7864     0.02814      27.949
+b_time_generic_box_cox_age_1         -0.3076     0.03640      -8.453
+b_time_generic_box_cox_age_2         -0.2898     0.03464      -8.365
+b_time_generic_box_cox_age_3         -0.2573     0.03176      -8.101
+b_time_generic_box_cox_age_4         -0.1882     0.02563      -7.344
+L_cost                                0.4181     0.01595      26.212
+b_cost_generic_box_cox_purpose_1     -2.9249     0.11019     -26.545
+b_cost_generic_box_cox_purpose_2     -1.5118     0.06384     -23.681
+b_cost_generic_box_cox_purpose_3     -3.1996     0.12582     -25.431
+                                    Rob.s.e. Rob.t.rat.(0)
+L_time                               0.04511        17.434
+b_time_generic_box_cox_age_1         0.05507        -5.586
+b_time_generic_box_cox_age_2         0.05215        -5.557
+b_time_generic_box_cox_age_3         0.04659        -5.523
+b_time_generic_box_cox_age_4         0.03925        -4.795
+L_cost                               0.02990        13.984
+b_cost_generic_box_cox_purpose_1     0.19905       -14.694
+b_cost_generic_box_cox_purpose_2     0.10846       -13.939
+b_cost_generic_box_cox_purpose_3     0.21605       -14.810
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                                                           L_time
+L_time                                                 7.9174e-04
+b_time_generic_box_cox_age_1                           9.6999e-04
+b_time_generic_box_cox_age_2                           9.3204e-04
+b_time_generic_box_cox_age_3                           8.5610e-04
+b_time_generic_box_cox_age_4                           6.3750e-04
+L_cost                                                 2.2357e-04
+b_cost_generic_box_cox_purpose_1                         0.001384
+b_cost_generic_box_cox_purpose_2                       5.5026e-04
+b_cost_generic_box_cox_purpose_3                         0.001050
+                                     b_time_generic_box_cox_age_1
+L_time                                                 9.6999e-04
+b_time_generic_box_cox_age_1                             0.001325
+b_time_generic_box_cox_age_2                             0.001173
+b_time_generic_box_cox_age_3                             0.001078
+b_time_generic_box_cox_age_4                           8.0738e-04
+L_cost                                                 2.5267e-04
+b_cost_generic_box_cox_purpose_1                         0.001914
+b_cost_generic_box_cox_purpose_2                       7.8319e-04
+b_cost_generic_box_cox_purpose_3                         0.001550
+                                     b_time_generic_box_cox_age_2
+L_time                                                 9.3204e-04
+b_time_generic_box_cox_age_1                             0.001173
+b_time_generic_box_cox_age_2                             0.001200
+b_time_generic_box_cox_age_3                             0.001035
+b_time_generic_box_cox_age_4                           7.7234e-04
+L_cost                                                 2.4690e-04
+b_cost_generic_box_cox_purpose_1                         0.001862
+b_cost_generic_box_cox_purpose_2                       7.7962e-04
+b_cost_generic_box_cox_purpose_3                         0.001458
+                                     b_time_generic_box_cox_age_3
+L_time                                                 8.5610e-04
+b_time_generic_box_cox_age_1                             0.001078
+b_time_generic_box_cox_age_2                             0.001035
+b_time_generic_box_cox_age_3                             0.001009
+b_time_generic_box_cox_age_4                           7.1209e-04
+L_cost                                                 2.2253e-04
+b_cost_generic_box_cox_purpose_1                         0.001649
+b_cost_generic_box_cox_purpose_2                       7.0816e-04
+b_cost_generic_box_cox_purpose_3                         0.001351
+                                     b_time_generic_box_cox_age_4
+L_time                                                 6.3750e-04
+b_time_generic_box_cox_age_1                           8.0738e-04
+b_time_generic_box_cox_age_2                           7.7234e-04
+b_time_generic_box_cox_age_3                           7.1209e-04
+b_time_generic_box_cox_age_4                           6.5668e-04
+L_cost                                                 1.4325e-04
+b_cost_generic_box_cox_purpose_1                         0.001073
+b_cost_generic_box_cox_purpose_2                       4.2138e-04
+b_cost_generic_box_cox_purpose_3                         0.001021
+                                                           L_cost
+L_time                                                 2.2357e-04
+b_time_generic_box_cox_age_1                           2.5267e-04
+b_time_generic_box_cox_age_2                           2.4690e-04
+b_time_generic_box_cox_age_3                           2.2253e-04
+b_time_generic_box_cox_age_4                           1.4325e-04
+L_cost                                                 2.5446e-04
+b_cost_generic_box_cox_purpose_1                         0.001208
+b_cost_generic_box_cox_purpose_2                       7.0706e-04
+b_cost_generic_box_cox_purpose_3                         0.001448
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                   0.001384
+b_time_generic_box_cox_age_1                             0.001914
+b_time_generic_box_cox_age_2                             0.001862
+b_time_generic_box_cox_age_3                             0.001649
+b_time_generic_box_cox_age_4                             0.001073
+L_cost                                                   0.001208
+b_cost_generic_box_cox_purpose_1                         0.012141
+b_cost_generic_box_cox_purpose_2                         0.004239
+b_cost_generic_box_cox_purpose_3                         0.008598
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                 5.5026e-04
+b_time_generic_box_cox_age_1                           7.8319e-04
+b_time_generic_box_cox_age_2                           7.7962e-04
+b_time_generic_box_cox_age_3                           7.0816e-04
+b_time_generic_box_cox_age_4                           4.2138e-04
+L_cost                                                 7.0706e-04
+b_cost_generic_box_cox_purpose_1                         0.004239
+b_cost_generic_box_cox_purpose_2                         0.004076
+b_cost_generic_box_cox_purpose_3                         0.005229
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                   0.001050
+b_time_generic_box_cox_age_1                             0.001550
+b_time_generic_box_cox_age_2                             0.001458
+b_time_generic_box_cox_age_3                             0.001351
+b_time_generic_box_cox_age_4                             0.001021
+L_cost                                                   0.001448
+b_cost_generic_box_cox_purpose_1                         0.008598
+b_cost_generic_box_cox_purpose_2                         0.005229
+b_cost_generic_box_cox_purpose_3                         0.015830
+
+Robust covariance matrix:
+                                                           L_time
+L_time                                                   0.002035
+b_time_generic_box_cox_age_1                             0.002359
+b_time_generic_box_cox_age_2                             0.002238
+b_time_generic_box_cox_age_3                             0.001979
+b_time_generic_box_cox_age_4                             0.001591
+L_cost                                                 7.9124e-04
+b_cost_generic_box_cox_purpose_1                         0.004286
+b_cost_generic_box_cox_purpose_2                         0.001518
+b_cost_generic_box_cox_purpose_3                         0.003336
+                                     b_time_generic_box_cox_age_1
+L_time                                                   0.002359
+b_time_generic_box_cox_age_1                             0.003033
+b_time_generic_box_cox_age_2                             0.002677
+b_time_generic_box_cox_age_3                             0.002369
+b_time_generic_box_cox_age_4                             0.001895
+L_cost                                                 8.3395e-04
+b_cost_generic_box_cox_purpose_1                         0.005522
+b_cost_generic_box_cox_purpose_2                         0.002095
+b_cost_generic_box_cox_purpose_3                         0.004401
+                                     b_time_generic_box_cox_age_2
+L_time                                                   0.002238
+b_time_generic_box_cox_age_1                             0.002677
+b_time_generic_box_cox_age_2                             0.002719
+b_time_generic_box_cox_age_3                             0.002249
+b_time_generic_box_cox_age_4                             0.001803
+L_cost                                                 8.0902e-04
+b_cost_generic_box_cox_purpose_1                         0.005292
+b_cost_generic_box_cox_purpose_2                         0.002125
+b_cost_generic_box_cox_purpose_3                         0.004345
+                                     b_time_generic_box_cox_age_3
+L_time                                                   0.001979
+b_time_generic_box_cox_age_1                             0.002369
+b_time_generic_box_cox_age_2                             0.002249
+b_time_generic_box_cox_age_3                             0.002170
+b_time_generic_box_cox_age_4                             0.001593
+L_cost                                                 7.1376e-04
+b_cost_generic_box_cox_purpose_1                         0.004784
+b_cost_generic_box_cox_purpose_2                         0.001869
+b_cost_generic_box_cox_purpose_3                         0.003854
+                                     b_time_generic_box_cox_age_4
+L_time                                                   0.001591
+b_time_generic_box_cox_age_1                             0.001895
+b_time_generic_box_cox_age_2                             0.001803
+b_time_generic_box_cox_age_3                             0.001593
+b_time_generic_box_cox_age_4                             0.001541
+L_cost                                                 5.2778e-04
+b_cost_generic_box_cox_purpose_1                         0.003268
+b_cost_generic_box_cox_purpose_2                         0.001236
+b_cost_generic_box_cox_purpose_3                         0.002844
+                                                           L_cost
+L_time                                                 7.9124e-04
+b_time_generic_box_cox_age_1                           8.3395e-04
+b_time_generic_box_cox_age_2                           8.0902e-04
+b_time_generic_box_cox_age_3                           7.1376e-04
+b_time_generic_box_cox_age_4                           5.2778e-04
+L_cost                                                 8.9406e-04
+b_cost_generic_box_cox_purpose_1                         0.004006
+b_cost_generic_box_cox_purpose_2                         0.001961
+b_cost_generic_box_cox_purpose_3                         0.004608
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                   0.004286
+b_time_generic_box_cox_age_1                             0.005522
+b_time_generic_box_cox_age_2                             0.005292
+b_time_generic_box_cox_age_3                             0.004784
+b_time_generic_box_cox_age_4                             0.003268
+L_cost                                                   0.004006
+b_cost_generic_box_cox_purpose_1                         0.039622
+b_cost_generic_box_cox_purpose_2                         0.012030
+b_cost_generic_box_cox_purpose_3                         0.026358
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                   0.001518
+b_time_generic_box_cox_age_1                             0.002095
+b_time_generic_box_cox_age_2                             0.002125
+b_time_generic_box_cox_age_3                             0.001869
+b_time_generic_box_cox_age_4                             0.001236
+L_cost                                                   0.001961
+b_cost_generic_box_cox_purpose_1                         0.012030
+b_cost_generic_box_cox_purpose_2                         0.011763
+b_cost_generic_box_cox_purpose_3                         0.014231
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                   0.003336
+b_time_generic_box_cox_age_1                             0.004401
+b_time_generic_box_cox_age_2                             0.004345
+b_time_generic_box_cox_age_3                             0.003854
+b_time_generic_box_cox_age_4                             0.002844
+L_cost                                                   0.004608
+b_cost_generic_box_cox_purpose_1                         0.026358
+b_cost_generic_box_cox_purpose_2                         0.014231
+b_cost_generic_box_cox_purpose_3                         0.046676
+
+Classical correlation matrix:
+                                                           L_time
+L_time                                                     1.0000
+b_time_generic_box_cox_age_1                               0.9472
+b_time_generic_box_cox_age_2                               0.9562
+b_time_generic_box_cox_age_3                               0.9579
+b_time_generic_box_cox_age_4                               0.8841
+L_cost                                                     0.4981
+b_cost_generic_box_cox_purpose_1                           0.4465
+b_cost_generic_box_cox_purpose_2                           0.3063
+b_cost_generic_box_cox_purpose_3                           0.2966
+                                     b_time_generic_box_cox_age_1
+L_time                                                     0.9472
+b_time_generic_box_cox_age_1                               1.0000
+b_time_generic_box_cox_age_2                               0.9307
+b_time_generic_box_cox_age_3                               0.9330
+b_time_generic_box_cox_age_4                               0.8657
+L_cost                                                     0.4352
+b_cost_generic_box_cox_purpose_1                           0.4773
+b_cost_generic_box_cox_purpose_2                           0.3371
+b_cost_generic_box_cox_purpose_3                           0.3385
+                                     b_time_generic_box_cox_age_2
+L_time                                                     0.9562
+b_time_generic_box_cox_age_1                               0.9307
+b_time_generic_box_cox_age_2                               1.0000
+b_time_generic_box_cox_age_3                               0.9408
+b_time_generic_box_cox_age_4                               0.8700
+L_cost                                                     0.4468
+b_cost_generic_box_cox_purpose_1                           0.4878
+b_cost_generic_box_cox_purpose_2                           0.3525
+b_cost_generic_box_cox_purpose_3                           0.3346
+                                     b_time_generic_box_cox_age_3
+L_time                                                     0.9579
+b_time_generic_box_cox_age_1                               0.9330
+b_time_generic_box_cox_age_2                               0.9408
+b_time_generic_box_cox_age_3                               1.0000
+b_time_generic_box_cox_age_4                               0.8749
+L_cost                                                     0.4392
+b_cost_generic_box_cox_purpose_1                           0.4711
+b_cost_generic_box_cox_purpose_2                           0.3492
+b_cost_generic_box_cox_purpose_3                           0.3381
+                                     b_time_generic_box_cox_age_4
+L_time                                                     0.8841
+b_time_generic_box_cox_age_1                               0.8657
+b_time_generic_box_cox_age_2                               0.8700
+b_time_generic_box_cox_age_3                               0.8749
+b_time_generic_box_cox_age_4                               1.0000
+L_cost                                                     0.3504
+b_cost_generic_box_cox_purpose_1                           0.3799
+b_cost_generic_box_cox_purpose_2                           0.2576
+b_cost_generic_box_cox_purpose_3                           0.3168
+                                                           L_cost
+L_time                                                     0.4981
+b_time_generic_box_cox_age_1                               0.4352
+b_time_generic_box_cox_age_2                               0.4468
+b_time_generic_box_cox_age_3                               0.4392
+b_time_generic_box_cox_age_4                               0.3504
+L_cost                                                     1.0000
+b_cost_generic_box_cox_purpose_1                           0.6874
+b_cost_generic_box_cox_purpose_2                           0.6943
+b_cost_generic_box_cox_purpose_3                           0.7214
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                     0.4465
+b_time_generic_box_cox_age_1                               0.4773
+b_time_generic_box_cox_age_2                               0.4878
+b_time_generic_box_cox_age_3                               0.4711
+b_time_generic_box_cox_age_4                               0.3799
+L_cost                                                     0.6874
+b_cost_generic_box_cox_purpose_1                           1.0000
+b_cost_generic_box_cox_purpose_2                           0.6025
+b_cost_generic_box_cox_purpose_3                           0.6202
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                     0.3063
+b_time_generic_box_cox_age_1                               0.3371
+b_time_generic_box_cox_age_2                               0.3525
+b_time_generic_box_cox_age_3                               0.3492
+b_time_generic_box_cox_age_4                               0.2576
+L_cost                                                     0.6943
+b_cost_generic_box_cox_purpose_1                           0.6025
+b_cost_generic_box_cox_purpose_2                           1.0000
+b_cost_generic_box_cox_purpose_3                           0.6509
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                     0.2966
+b_time_generic_box_cox_age_1                               0.3385
+b_time_generic_box_cox_age_2                               0.3346
+b_time_generic_box_cox_age_3                               0.3381
+b_time_generic_box_cox_age_4                               0.3168
+L_cost                                                     0.7214
+b_cost_generic_box_cox_purpose_1                           0.6202
+b_cost_generic_box_cox_purpose_2                           0.6509
+b_cost_generic_box_cox_purpose_3                           1.0000
+
+Robust correlation matrix:
+                                                           L_time
+L_time                                                     1.0000
+b_time_generic_box_cox_age_1                               0.9497
+b_time_generic_box_cox_age_2                               0.9512
+b_time_generic_box_cox_age_3                               0.9415
+b_time_generic_box_cox_age_4                               0.8986
+L_cost                                                     0.5866
+b_cost_generic_box_cox_purpose_1                           0.4774
+b_cost_generic_box_cox_purpose_2                           0.3103
+b_cost_generic_box_cox_purpose_3                           0.3423
+                                     b_time_generic_box_cox_age_1
+L_time                                                     0.9497
+b_time_generic_box_cox_age_1                               1.0000
+b_time_generic_box_cox_age_2                               0.9322
+b_time_generic_box_cox_age_3                               0.9233
+b_time_generic_box_cox_age_4                               0.8766
+L_cost                                                     0.5064
+b_cost_generic_box_cox_purpose_1                           0.5037
+b_cost_generic_box_cox_purpose_2                           0.3508
+b_cost_generic_box_cox_purpose_3                           0.3699
+                                     b_time_generic_box_cox_age_2
+L_time                                                     0.9512
+b_time_generic_box_cox_age_1                               0.9322
+b_time_generic_box_cox_age_2                               1.0000
+b_time_generic_box_cox_age_3                               0.9259
+b_time_generic_box_cox_age_4                               0.8807
+L_cost                                                     0.5189
+b_cost_generic_box_cox_purpose_1                           0.5098
+b_cost_generic_box_cox_purpose_2                           0.3758
+b_cost_generic_box_cox_purpose_3                           0.3857
+                                     b_time_generic_box_cox_age_3
+L_time                                                     0.9415
+b_time_generic_box_cox_age_1                               0.9233
+b_time_generic_box_cox_age_2                               0.9259
+b_time_generic_box_cox_age_3                               1.0000
+b_time_generic_box_cox_age_4                               0.8711
+L_cost                                                     0.5124
+b_cost_generic_box_cox_purpose_1                           0.5160
+b_cost_generic_box_cox_purpose_2                           0.3700
+b_cost_generic_box_cox_purpose_3                           0.3829
+                                     b_time_generic_box_cox_age_4
+L_time                                                     0.8986
+b_time_generic_box_cox_age_1                               0.8766
+b_time_generic_box_cox_age_2                               0.8807
+b_time_generic_box_cox_age_3                               0.8711
+b_time_generic_box_cox_age_4                               1.0000
+L_cost                                                     0.4497
+b_cost_generic_box_cox_purpose_1                           0.4182
+b_cost_generic_box_cox_purpose_2                           0.2903
+b_cost_generic_box_cox_purpose_3                           0.3354
+                                                           L_cost
+L_time                                                     0.5866
+b_time_generic_box_cox_age_1                               0.5064
+b_time_generic_box_cox_age_2                               0.5189
+b_time_generic_box_cox_age_3                               0.5124
+b_time_generic_box_cox_age_4                               0.4497
+L_cost                                                     1.0000
+b_cost_generic_box_cox_purpose_1                           0.6730
+b_cost_generic_box_cox_purpose_2                           0.6047
+b_cost_generic_box_cox_purpose_3                           0.7133
+                                 b_cost_generic_box_cox_purpose_1
+L_time                                                     0.4774
+b_time_generic_box_cox_age_1                               0.5037
+b_time_generic_box_cox_age_2                               0.5098
+b_time_generic_box_cox_age_3                               0.5160
+b_time_generic_box_cox_age_4                               0.4182
+L_cost                                                     0.6730
+b_cost_generic_box_cox_purpose_1                           1.0000
+b_cost_generic_box_cox_purpose_2                           0.5572
+b_cost_generic_box_cox_purpose_3                           0.6129
+                                 b_cost_generic_box_cox_purpose_2
+L_time                                                     0.3103
+b_time_generic_box_cox_age_1                               0.3508
+b_time_generic_box_cox_age_2                               0.3758
+b_time_generic_box_cox_age_3                               0.3700
+b_time_generic_box_cox_age_4                               0.2903
+L_cost                                                     0.6047
+b_cost_generic_box_cox_purpose_1                           0.5572
+b_cost_generic_box_cox_purpose_2                           1.0000
+b_cost_generic_box_cox_purpose_3                           0.6073
+                                 b_cost_generic_box_cox_purpose_3
+L_time                                                     0.3423
+b_time_generic_box_cox_age_1                               0.3699
+b_time_generic_box_cox_age_2                               0.3857
+b_time_generic_box_cox_age_3                               0.3829
+b_time_generic_box_cox_age_4                               0.3354
+L_cost                                                     0.7133
+b_cost_generic_box_cox_purpose_1                           0.6129
+b_cost_generic_box_cox_purpose_2                           0.6073
+b_cost_generic_box_cox_purpose_3                           1.0000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 602464          0.07189027
+ 602460          0.07970517
+ 603224          0.09760918
+ 700018          0.10164499
+ 601761          0.10598900
+ 603663          0.10894059
+ 700997          0.11271045
+ 605392          0.11755566
+ 603915          0.13892173
+ 605881          0.15019652
+ 701155          0.15392540
+ 604537          0.15504345
+ 605801          0.17395922
+ 603242          0.17687218
+ 600687          0.18172769
+ 606036          0.19244785
+ 600789          0.19843897
+ 701326          0.20095297
+ 603889          0.21267799
+ 700011          0.22497703
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                 
+modelName              "1000_2313_3314_4000_5000_6000_7000"                                                                  
+modelDescr             "MNL proposed by Delphos"                                                                             
+indivID                "RESP_ID"                                                                                             
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_base_train_80/"
+debug                  "FALSE"                                                                                               
+nCores                 "1"                                                                                                   
+workInLogs             "FALSE"                                                                                               
+seed                   "13"                                                                                                  
+mixing                 "FALSE"                                                                                               
+HB                     "FALSE"                                                                                               
+noValidation           "FALSE"                                                                                               
+noDiagnostics          "FALSE"                                                                                               
+calculateLLC           "TRUE"                                                                                                
+analyticHessian        "FALSE"                                                                                               
+dropLoopExpansion      "FALSE"                                                                                               
+dropRedefCheck         "FALSE"                                                                                               
+memorySaver            "FALSE"                                                                                               
+panelData              "TRUE"                                                                                                
+analyticGrad           "TRUE"                                                                                                
+analyticGrad_manualSet "FALSE"                                                                                               
+overridePanel          "FALSE"                                                                                               
+preventOverridePanel   "FALSE"                                                                                               
+noModification         "FALSE"                                                                                               
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic_box_cox_age_1 * (AGE_COMB_CAT == 
+        1) * ((TIME_MIN_L^L_time - 1)/L_time) + b_time_generic_box_cox_age_2 * 
+        (AGE_COMB_CAT == 2) * ((TIME_MIN_L^L_time - 1)/L_time) + 
+        b_time_generic_box_cox_age_3 * (AGE_COMB_CAT == 3) * 
+            ((TIME_MIN_L^L_time - 1)/L_time) + b_time_generic_box_cox_age_4 * 
+        (AGE_COMB_CAT == 4) * ((TIME_MIN_L^L_time - 1)/L_time) + 
+        b_cost_generic_box_cox_purpose_1 * (PURPOSE3 == 1) * 
+            ((COST_L^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_2 * 
+        (PURPOSE3 == 2) * ((COST_L^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_3 * 
+        (PURPOSE3 == 3) * ((COST_L^L_cost - 1)/L_cost)
+    V[["right"]] <- b_time_generic_box_cox_age_1 * (AGE_COMB_CAT == 
+        1) * ((TIME_MIN_R^L_time - 1)/L_time) + b_time_generic_box_cox_age_2 * 
+        (AGE_COMB_CAT == 2) * ((TIME_MIN_R^L_time - 1)/L_time) + 
+        b_time_generic_box_cox_age_3 * (AGE_COMB_CAT == 3) * 
+            ((TIME_MIN_R^L_time - 1)/L_time) + b_time_generic_box_cox_age_4 * 
+        (AGE_COMB_CAT == 4) * ((TIME_MIN_R^L_time - 1)/L_time) + 
+        b_cost_generic_box_cox_purpose_1 * (PURPOSE3 == 1) * 
+            ((COST_R^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_2 * 
+        (PURPOSE3 == 2) * ((COST_R^L_cost - 1)/L_cost) + b_cost_generic_box_cox_purpose_3 * 
+        (PURPOSE3 == 3) * ((COST_R^L_cost - 1)/L_cost)
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}

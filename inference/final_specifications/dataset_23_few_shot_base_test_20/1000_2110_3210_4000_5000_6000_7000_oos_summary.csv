@@ -1,0 +1,2 @@
+specification,numParams,numResids,maximum,vcHessianConditionNumber,successfulEstimation,LL0,LLC,LLout,rho2_0,adjRho2_0,rho2_C,adjRho2_C,AIC,BIC,eigValue,timeTaken,nFreeParams,skipped
+1000_2110_3210_4000_5000_6000_7000,2,2992,-1479.9904931975545,,1,,,-1479.9904931975545,,,,,2963.980986395109,2975.9883810732977,,0.022698400003719144,2,0

@@ -1,0 +1,179 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_2110_3310_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 17:11:07.701678
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -190.20092
+     reciprocal of condition number         : 0.00063035
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -5664.04
+Rho-squared vs equal shares                  :  0.3163 
+Adj.Rho-squared vs equal shares              :  0.3159 
+Rho-squared vs observed shares               :  0.3163 
+Adj.Rho-squared vs observed shares           :  0.3161 
+AIC                                         :  11334.07 
+BIC                                         :  11356.24 
+
+Estimated parameters                        : 3
+Time taken (hh:mm:ss)                       :  00:00:0.66 
+     pre-estimation                         :  00:00:0.12 
+     estimation                             :  00:00:0.3 
+     post-estimation                        :  00:00:0.23 
+Iterations                                  :  16  
+
+Unconstrained optimisation.
+
+Estimates:
+                          Estimate        s.e.   t.rat.(0)    Rob.s.e.
+b_time_generic            -0.09382    0.002636      -35.59    0.005370
+L_cost                     0.42299    0.014620       28.93    0.028413
+b_cost_generic_box_cox    -2.15282    0.071615      -30.06    0.121390
+                       Rob.t.rat.(0)
+b_time_generic                -17.47
+L_cost                         14.89
+b_cost_generic_box_cox        -17.73
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                               b_time_generic                 L_cost
+b_time_generic                      6.949e-06             -8.971e-06
+L_cost                             -8.971e-06             2.1375e-04
+b_cost_generic_box_cox              4.728e-05             8.0485e-04
+                       b_cost_generic_box_cox
+b_time_generic                      4.728e-05
+L_cost                             8.0485e-04
+b_cost_generic_box_cox               0.005129
+
+Robust covariance matrix:
+                               b_time_generic                 L_cost
+b_time_generic                      2.884e-05             -4.518e-05
+L_cost                             -4.518e-05             8.0730e-04
+b_cost_generic_box_cox             2.2699e-04               0.002091
+                       b_cost_generic_box_cox
+b_time_generic                     2.2699e-04
+L_cost                               0.002091
+b_cost_generic_box_cox               0.014736
+
+Classical correlation matrix:
+                               b_time_generic                 L_cost
+b_time_generic                         1.0000                -0.2328
+L_cost                                -0.2328                 1.0000
+b_cost_generic_box_cox                 0.2505                 0.7687
+                       b_cost_generic_box_cox
+b_time_generic                         0.2505
+L_cost                                 0.7687
+b_cost_generic_box_cox                 1.0000
+
+Robust correlation matrix:
+                               b_time_generic                 L_cost
+b_time_generic                         1.0000                -0.2961
+L_cost                                -0.2961                 1.0000
+b_cost_generic_box_cox                 0.3482                 0.6063
+                       b_cost_generic_box_cox
+b_time_generic                         0.3482
+L_cost                                 0.6063
+b_cost_generic_box_cox                 1.0000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 700018          0.02172424
+ 700997          0.02455701
+ 604537          0.05401046
+ 602464          0.06036263
+ 605392          0.06459977
+ 700610          0.08407351
+ 606036          0.08913925
+ 700022          0.10057711
+ 700503          0.10473192
+ 601761          0.10734251
+ 700011          0.11844150
+ 701471          0.13153341
+ 602460          0.13391618
+ 700490          0.13424077
+ 604906          0.14135487
+ 605569          0.14440505
+ 700138          0.14702193
+ 700116          0.16443666
+ 700140          0.16467017
+ 604002          0.17151088
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                     
+modelName              "1000_2110_3310_4000_5000_6000_7000"                                                                      
+modelDescr             "MNL proposed by Delphos"                                                                                 
+indivID                "RESP_ID"                                                                                                 
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_extended_train_80/"
+debug                  "FALSE"                                                                                                   
+nCores                 "1"                                                                                                       
+workInLogs             "FALSE"                                                                                                   
+seed                   "13"                                                                                                      
+mixing                 "FALSE"                                                                                                   
+HB                     "FALSE"                                                                                                   
+noValidation           "FALSE"                                                                                                   
+noDiagnostics          "FALSE"                                                                                                   
+calculateLLC           "TRUE"                                                                                                    
+analyticHessian        "FALSE"                                                                                                   
+dropLoopExpansion      "FALSE"                                                                                                   
+dropRedefCheck         "FALSE"                                                                                                   
+memorySaver            "FALSE"                                                                                                   
+panelData              "TRUE"                                                                                                    
+analyticGrad           "TRUE"                                                                                                    
+analyticGrad_manualSet "FALSE"                                                                                                   
+overridePanel          "FALSE"                                                                                                   
+preventOverridePanel   "FALSE"                                                                                                   
+noModification         "FALSE"                                                                                                   
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic * TIME_MIN_L + b_cost_generic_box_cox * 
+        ((COST_L^L_cost - 1)/L_cost)
+    V[["right"]] <- b_time_generic * TIME_MIN_R + b_cost_generic_box_cox * 
+        ((COST_R^L_cost - 1)/L_cost)
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}

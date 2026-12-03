@@ -56,6 +56,16 @@ covariates:
       - 1
       - 2
       - 3
+  car_access:
+    id: 5
+    source: NCARS_PRIVATE
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4 
   education:
     id: 7
     source: EDU_COMB
@@ -95,7 +105,6 @@ covariates:
     source: HHSIZE_COMB
     type: categorical
     levels:
-      - 0
       - 1
       - 2
       - 3
@@ -114,15 +123,8 @@ covariates:
     levels:
       - 0
       - 1
-  recruitment_type:
-    id: 14
-    source: RECRUITMENTTYPE
-    type: categorical
-    levels:
-      - 1
-      - 2
   freq_au_ov_active:
-    id: 15
+    id: 14
     source: FREQ_AU_OV_ACTIVE
     type: categorical
     levels:
@@ -133,14 +135,14 @@ covariates:
       - 5
       - 6
   delay:
-    id: 16
+    id: 15
     source: DELAY
     type: categorical
     levels:
       - 1
       - 2
   activity_orig:
-    id: 17
+    id: 16
     source: ACTIVITY_ORIG
     type: categorical
     levels:
@@ -153,7 +155,7 @@ covariates:
       - 7
       - 8
   activity_dest:
-    id: 18
+    id: 17
     source: ACTIVITY_DEST
     type: categorical
     levels:
@@ -165,9 +167,9 @@ covariates:
       - 6
       - 7
       - 8
-path_choice_dataset: choice_data.csv
+path_choice_dataset: SP_data_VTT2022_car_exp1A_formatted_extended.csv
 rewards_path: rewards
-ll_null: null
-ll_linear: null
-n_obs: null
-df_name: KiM2024_SP1_Car_v10_Extended
+ll_null: -10358.39
+ll_linear: -7866.18
+n_obs: 14944
+df_name: SP_data_VTT2022_car_exp1A_Extended

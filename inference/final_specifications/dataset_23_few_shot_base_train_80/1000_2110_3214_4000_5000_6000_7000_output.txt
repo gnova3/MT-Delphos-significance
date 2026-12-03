@@ -1,0 +1,233 @@
+Model run by rta using Apollo 0.3.7 on R 4.5.1 for Windows.
+Please acknowledge the use of Apollo by citing Hess & Palma (2019)
+  DOI 10.1016/j.jocm.2019.100170
+  www.ApolloChoiceModelling.com
+
+Model name                                  : 1000_2110_3214_4000_5000_6000_7000
+Model description                           : MNL proposed by Delphos
+Model run at                                : 2026-12-02 16:25:12.110317
+Estimation method                           : bgw
+Estimation diagnosis                        : Relative function convergence (favorable)
+Optimisation diagnosis                      : Maximum found
+     hessian properties                     : Negative definite
+     maximum eigenvalue                     : -17.309376
+     reciprocal of condition number         : 5.86427e-05
+Number of individuals                       : 1494
+Number of rows in database                  : 11952
+Number of modelled outcomes                 : 11952
+
+Number of cores used                        :  1 
+Model without mixing
+
+LL(start)                                   : -8284.5
+LL at equal shares, LL(0)                   : -8284.5
+LL at observed shares, LL(C)                : -8284.45
+LL(final)                                   : -5539.8
+Rho-squared vs equal shares                  :  0.3313 
+Adj.Rho-squared vs equal shares              :  0.3308 
+Rho-squared vs observed shares               :  0.3313 
+Adj.Rho-squared vs observed shares           :  0.3309 
+AIC                                         :  11087.6 
+BIC                                         :  11117.15 
+
+Estimated parameters                        : 4
+Time taken (hh:mm:ss)                       :  00:00:0.48 
+     pre-estimation                         :  00:00:0.12 
+     estimation                             :  00:00:0.26 
+     post-estimation                        :  00:00:0.11 
+Iterations                                  :  13  
+
+Unconstrained optimisation.
+
+Estimates:
+                                Estimate        s.e.   t.rat.(0)    Rob.s.e.
+b_time_generic                  -0.08601    0.002419      -35.56    0.004557
+b_cost_generic_log_purpose_1    -6.05065    0.175218      -34.53    0.313740
+b_cost_generic_log_purpose_2    -3.64262    0.122510      -29.73    0.218922
+b_cost_generic_log_purpose_3    -8.11093    0.233036      -34.81    0.423273
+                             Rob.t.rat.(0)
+b_time_generic                      -18.87
+b_cost_generic_log_purpose_1        -19.29
+b_cost_generic_log_purpose_2        -16.64
+b_cost_generic_log_purpose_3        -19.16
+
+
+Overview of choices for MNL model component :
+                                     left    right
+Times available                  11952.00 11952.00
+Times chosen                      5992.00  5960.00
+Percentage chosen overall           50.13    49.87
+Percentage chosen when available    50.13    49.87
+
+
+
+Classical covariance matrix:
+                                           b_time_generic
+b_time_generic                                  5.850e-06
+b_cost_generic_log_purpose_1                   1.6010e-04
+b_cost_generic_log_purpose_2                   1.2205e-04
+b_cost_generic_log_purpose_3                   2.8877e-04
+                             b_cost_generic_log_purpose_1
+b_time_generic                                 1.6010e-04
+b_cost_generic_log_purpose_1                     0.030701
+b_cost_generic_log_purpose_2                     0.003340
+b_cost_generic_log_purpose_3                     0.007903
+                             b_cost_generic_log_purpose_2
+b_time_generic                                 1.2205e-04
+b_cost_generic_log_purpose_1                     0.003340
+b_cost_generic_log_purpose_2                     0.015009
+b_cost_generic_log_purpose_3                     0.006025
+                             b_cost_generic_log_purpose_3
+b_time_generic                                 2.8877e-04
+b_cost_generic_log_purpose_1                     0.007903
+b_cost_generic_log_purpose_2                     0.006025
+b_cost_generic_log_purpose_3                     0.054306
+
+Robust covariance matrix:
+                                           b_time_generic
+b_time_generic                                  2.077e-05
+b_cost_generic_log_purpose_1                   5.6805e-04
+b_cost_generic_log_purpose_2                   4.2662e-04
+b_cost_generic_log_purpose_3                   7.9539e-04
+                             b_cost_generic_log_purpose_1
+b_time_generic                                 5.6805e-04
+b_cost_generic_log_purpose_1                      0.09843
+b_cost_generic_log_purpose_2                      0.01167
+b_cost_generic_log_purpose_3                      0.02175
+                             b_cost_generic_log_purpose_2
+b_time_generic                                 4.2662e-04
+b_cost_generic_log_purpose_1                      0.01167
+b_cost_generic_log_purpose_2                      0.04793
+b_cost_generic_log_purpose_3                      0.01626
+                             b_cost_generic_log_purpose_3
+b_time_generic                                 7.9539e-04
+b_cost_generic_log_purpose_1                      0.02175
+b_cost_generic_log_purpose_2                      0.01626
+b_cost_generic_log_purpose_3                      0.17916
+
+Classical correlation matrix:
+                                           b_time_generic
+b_time_generic                                     1.0000
+b_cost_generic_log_purpose_1                       0.3778
+b_cost_generic_log_purpose_2                       0.4119
+b_cost_generic_log_purpose_3                       0.5123
+                             b_cost_generic_log_purpose_1
+b_time_generic                                     0.3778
+b_cost_generic_log_purpose_1                       1.0000
+b_cost_generic_log_purpose_2                       0.1556
+b_cost_generic_log_purpose_3                       0.1935
+                             b_cost_generic_log_purpose_2
+b_time_generic                                     0.4119
+b_cost_generic_log_purpose_1                       0.1556
+b_cost_generic_log_purpose_2                       1.0000
+b_cost_generic_log_purpose_3                       0.2110
+                             b_cost_generic_log_purpose_3
+b_time_generic                                     0.5123
+b_cost_generic_log_purpose_1                       0.1935
+b_cost_generic_log_purpose_2                       0.2110
+b_cost_generic_log_purpose_3                       1.0000
+
+Robust correlation matrix:
+                                           b_time_generic
+b_time_generic                                     1.0000
+b_cost_generic_log_purpose_1                       0.3973
+b_cost_generic_log_purpose_2                       0.4276
+b_cost_generic_log_purpose_3                       0.4123
+                             b_cost_generic_log_purpose_1
+b_time_generic                                     0.3973
+b_cost_generic_log_purpose_1                       1.0000
+b_cost_generic_log_purpose_2                       0.1699
+b_cost_generic_log_purpose_3                       0.1638
+                             b_cost_generic_log_purpose_2
+b_time_generic                                     0.4276
+b_cost_generic_log_purpose_1                       0.1699
+b_cost_generic_log_purpose_2                       1.0000
+b_cost_generic_log_purpose_3                       0.1755
+                             b_cost_generic_log_purpose_3
+b_time_generic                                     0.4123
+b_cost_generic_log_purpose_1                       0.1638
+b_cost_generic_log_purpose_2                       0.1755
+b_cost_generic_log_purpose_3                       1.0000
+
+ 20 most extreme outliers in terms of lowest average per choice prediction:
+     ID Avg prob per choice
+ 602464          0.06965968
+ 602460          0.08096315
+ 605392          0.13639459
+ 700490          0.14718147
+ 605881          0.14843236
+ 606313          0.14861604
+ 606290          0.16089661
+ 701471          0.16233365
+ 600687          0.17080577
+ 700997          0.17739884
+ 601761          0.18226018
+ 606036          0.18845773
+ 603915          0.19431316
+ 700134          0.19704338
+ 602304          0.20088514
+ 603224          0.21276324
+ 600789          0.21680959
+ 701155          0.21724287
+ 700970          0.21979984
+ 701329          0.22053020
+
+Settings and functions used in model definition:
+
+apollo_control
+--------------
+                       Value                                                                                                 
+modelName              "1000_2110_3214_4000_5000_6000_7000"                                                                  
+modelDescr             "MNL proposed by Delphos"                                                                             
+indivID                "RESP_ID"                                                                                             
+outputDirectory        "C:/Delphos/MT-Delphos-significance/inference/final_specifications/dataset_23_few_shot_base_train_80/"
+debug                  "FALSE"                                                                                               
+nCores                 "1"                                                                                                   
+workInLogs             "FALSE"                                                                                               
+seed                   "13"                                                                                                  
+mixing                 "FALSE"                                                                                               
+HB                     "FALSE"                                                                                               
+noValidation           "FALSE"                                                                                               
+noDiagnostics          "FALSE"                                                                                               
+calculateLLC           "TRUE"                                                                                                
+analyticHessian        "FALSE"                                                                                               
+dropLoopExpansion      "FALSE"                                                                                               
+dropRedefCheck         "FALSE"                                                                                               
+memorySaver            "FALSE"                                                                                               
+panelData              "TRUE"                                                                                                
+analyticGrad           "TRUE"                                                                                                
+analyticGrad_manualSet "FALSE"                                                                                               
+overridePanel          "FALSE"                                                                                               
+preventOverridePanel   "FALSE"                                                                                               
+noModification         "FALSE"                                                                                               
+
+Hessian routines attempted
+--------------------------
+numerical jacobian of LL analytical gradient
+
+
+apollo_probabilities
+----------------------
+function (apollo_beta, apollo_inputs, functionality = "estimate") 
+{
+    apollo_attach(apollo_beta, apollo_inputs)
+    on.exit(apollo_detach(apollo_beta, apollo_inputs))
+    P = list()
+    V = list()
+    V <- list()
+    V[["left"]] <- b_time_generic * TIME_MIN_L + b_cost_generic_log_purpose_1 * 
+        (PURPOSE3 == 1) * log(1 + COST_L) + b_cost_generic_log_purpose_2 * 
+        (PURPOSE3 == 2) * log(1 + COST_L) + b_cost_generic_log_purpose_3 * 
+        (PURPOSE3 == 3) * log(1 + COST_L)
+    V[["right"]] <- b_time_generic * TIME_MIN_R + b_cost_generic_log_purpose_1 * 
+        (PURPOSE3 == 1) * log(1 + COST_R) + b_cost_generic_log_purpose_2 * 
+        (PURPOSE3 == 2) * log(1 + COST_R) + b_cost_generic_log_purpose_3 * 
+        (PURPOSE3 == 3) * log(1 + COST_R)
+    mnl_settings = list(alternatives = c(left = 1, right = 2), 
+        avail = list(left = av_1, right = av_2), choiceVar = CHOICE, 
+        utilities = V)
+    P[["model"]] = apollo_mnl(mnl_settings, functionality)
+    P = apollo_panelProd(P, apollo_inputs, functionality)
+    P = apollo_prepareProb(P, apollo_inputs, functionality)
+    return(P)
+}
