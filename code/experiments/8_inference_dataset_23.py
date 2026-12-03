@@ -311,7 +311,7 @@ def adapt_trainer_few_shot(
             frac = min(1.0, valid_rounds / max(adaptation_rounds, 1))
             eps = eps_start + frac * (eps_end - eps_start)
             episode = generate_episode_with_strategy(
-                trainer, runtime, "epsilon_greedy", epsilon=eps, temperature=temperature
+                trainer, runtime, "greedy", epsilon=eps, temperature=temperature
             )
         else:
             episode = generate_episode_with_strategy(
