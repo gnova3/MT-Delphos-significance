@@ -225,10 +225,16 @@ def run_pareto_and_oos(
             case_name=output_dir.name,
         )
 
-    if str(PROJECT_ROOT) not in sys.path:
-        sys.path.insert(0, str(PROJECT_ROOT))
+    import importlib.util
+    import matplotlib.pyplot as plt
 
-    fig, _ = plot_two_sided_pareto(
+    utils_spec = importlib.util.spec_from_file_location(
+        "manuscript_inference_utils", PROJECT_ROOT / "inference" / "utils.py"
+    )
+    manuscript_utils = importlib.util.module_from_spec(utils_spec)
+    utils_spec.loader.exec_module(manuscript_utils)
+
+    fig, _ = manuscript_utils.plot_two_sided_pareto(
         task_name=f"Dataset 23 ({output_dir.name})",
         curriculum_scales=[20],
         run_dir=output_dir,
