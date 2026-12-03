@@ -592,7 +592,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    if args.max_attempts is not None and args.max_attempts <= 0:
+    if args.max_attempts is not None and (args.max_attempts <= 0 or args.max_attempts == float("inf")):
         args.max_attempts = None
     set_seed(args.seed)
     ensure_dataset_baselines([YAML_BASE, YAML_EXTENDED], recompute=args.recompute_baselines)
