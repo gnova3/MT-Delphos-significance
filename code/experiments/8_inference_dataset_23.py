@@ -58,6 +58,8 @@ from mdp.runtime import build_runtimes
 from mdp.state import Specification, Term
 from mdp.task import Task
 from trainer.trainer import Trainer
+from inference.utils import plot_two_sided_pareto
+import matplotlib.pyplot as plt
 
 
 DEFAULT_CHECKPOINT = (
@@ -223,6 +225,21 @@ def run_pareto_and_oos(
             case_name=output_dir.name,
         )
 
+    if str(PROJECT_ROOT) not in sys.path:
+        sys.path.insert(0, str(PROJECT_ROOT))
+
+    fig, _ = plot_two_sided_pareto(
+        task_name=f"Dataset 23 ({output_dir.name})",
+        curriculum_scales=[20],
+        run_dir=output_dir,
+        show_candidates=True,
+        output_stem=f"pareto_two_sided_{output_dir.name}",
+        figures_dir=output_dir,
+        show_best_model=False,
+        show_legend=False,
+    )
+    plt.close(fig)
+
 
 def estimate_pareto_final_specifications(
     pareto_df: pd.DataFrame,
@@ -265,6 +282,9 @@ def adapt_trainer_few_shot(
     max_adaptation_attempts: int,
     temperature: float,
     output_dir: Path,
+    adapt_strategy: str = "boltzmann",
+    eps_start: float = 0.5,
+    eps_end: float = 0.05,
 ) -> dict:
     """
     Fine-tune all parameters (`fine_tune_all`) of `trainer.agent` on `train_task`
@@ -282,9 +302,16 @@ def adapt_trainer_few_shot(
     valid_rounds = 0
     attempts = 0
     while valid_rounds < adaptation_rounds and attempts < max_adaptation_attempts:
-        episode = generate_episode_with_strategy(
-            trainer, runtime, "boltzmann", epsilon=0.0, temperature=temperature
-        )
+        if adapt_strategy == "epsilon_greedy":
+            frac = min(1.0, valid_rounds / max(adaptation_rounds, 1))
+            eps = eps_start + frac * (eps_end - eps_start)
+            episode = generate_episode_with_strategy(
+                trainer, runtime, "epsilon_greedy", epsilon=eps, temperature=temperature
+            )
+        else:
+            episode = generate_episode_with_strategy(
+                trainer, runtime, "boltzmann", epsilon=0.0, temperature=temperature
+            )
         trainer.store_episode(episode)
         trainer.update_from_replay()
         if float(episode.reward) != -1.0:
@@ -406,6 +433,9 @@ def run_case_b1_few_shot_base(args: argparse.Namespace) -> None:
         max_adaptation_attempts=args.max_adaptation_attempts,
         temperature=args.temperature,
         output_dir=out_dir,
+        adapt_strategy="epsilon_greedy",
+        eps_start=args.eps_start,
+        eps_end=args.eps_end,
     )
     adapt_meta.update({"case": "few_shot_base", "temperature": args.temperature, "n_models": args.n_models})
 
@@ -473,6 +503,9 @@ def run_case_b2_few_shot_extended(args: argparse.Namespace) -> None:
         max_adaptation_attempts=args.max_adaptation_attempts,
         temperature=args.temperature,
         output_dir=out_dir,
+        adapt_strategy="epsilon_greedy",
+        eps_start=args.eps_start,
+        eps_end=args.eps_end,
     )
     adapt_meta.update(
         {
@@ -538,6 +571,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--adaptation-rounds", type=int, default=50, help="Valid adaptation episodes for few-shot.")
     parser.add_argument("--max-adaptation-attempts", type=int, default=300, help="Max adaptation attempts.")
     parser.add_argument("--temperature", type=float, default=0.05, help="Boltzmann temperature (default: 0.05).")
+    parser.add_argument("--eps-start", type=float, default=0.5, help="Initial epsilon for Case B2 few-shot decay.")
+    parser.add_argument("--eps-end", type=float, default=0.05, help="Final epsilon for Case B2 few-shot decay.")
     parser.add_argument("--batch-size", type=int, default=16, help="Replay batch size during few-shot adaptation.")
     parser.add_argument("--n-workers", type=int, default=4, help="Parallel Apollo estimation workers.")
     parser.add_argument("--seed", type=int, default=42, help="Reproducibility seed.")

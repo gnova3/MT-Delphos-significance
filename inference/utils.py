@@ -643,6 +643,7 @@ def plot_two_sided_pareto(
     show_candidates: bool = False,
     show_best_model: bool = False,
     show_legend: bool = True,
+    run_dir: Optional[Path] = None,
 ) -> Tuple[plt.Figure, Tuple[plt.Axes, plt.Axes]]:
     """
     Generate publication two-sided Pareto frontier plot:
@@ -674,7 +675,9 @@ def plot_two_sided_pareto(
     if show_candidates and len(curriculum_scales) == 1:
         # Single champion search run mode (Manuscript Figures V and VI)
         n_ds = curriculum_scales[0]
-        if seed == "champion" or seed is None:
+        if run_dir is not None:
+            c_seed = seed
+        elif seed == "champion" or seed is None:
             c_seed, run_dir = find_champion_seed(task_dir, n_datasets=n_ds, budget=budget)
         else:
             pattern = f"ds{n_ds:02d}_boltzmann_temp0.05_*seed_{seed}"

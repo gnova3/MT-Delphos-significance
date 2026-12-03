@@ -107,7 +107,7 @@ def split_task_dataset(
 
     train_n_obs = len(train_df)
     test_n_obs = len(test_df)
-    total_n_obs = max(task.n_obs, train_n_obs + test_n_obs, 1)
+    total_n_obs = max(task.n_obs or 0, train_n_obs + test_n_obs, 1)
 
     scale_train = train_n_obs / total_n_obs
     scale_test = test_n_obs / total_n_obs
